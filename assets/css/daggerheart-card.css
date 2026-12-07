@@ -1,0 +1,384 @@
+/* ==========================================================================
+   Official Daggerheart Adversary Stat Block Template (PT-BR)
+   Warm parchment ledger + espresso ink + antique brass framing
+   ========================================================================== */
+
+.dh-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.9rem;
+}
+
+.dh-toolbar-group {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.dh-toggle-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+  user-select: none;
+}
+
+.dh-toggle-label input {
+  accent-color: var(--accent-soul);
+  width: 15px;
+  height: 15px;
+}
+
+.dh-card {
+  position: relative;
+  background: linear-gradient(180deg, #f8f2e6 0%, #efe5d1 100%);
+  color: #1d1612;
+  border: 2px solid #2b211b;
+  border-radius: 6px;
+  padding: 1.5rem 1.75rem 1.65rem;
+  box-shadow:
+    inset 0 0 0 3px #f6efdf,
+    inset 0 0 0 4px #b88c3e,
+    0 18px 40px rgba(0, 0, 0, 0.5);
+  font-family: var(--font-body);
+}
+
+/* Corner decorative brackets */
+.dh-card::before,
+.dh-card::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-color: #8f6522;
+  border-style: solid;
+  pointer-events: none;
+}
+
+.dh-card::before {
+  top: 9px;
+  left: 9px;
+  border-width: 2px 0 0 2px;
+}
+
+.dh-card::after {
+  bottom: 9px;
+  right: 9px;
+  border-width: 0 2px 2px 0;
+}
+
+/* Header */
+.dh-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  border-bottom: 2px solid #2b211b;
+  padding-bottom: 0.8rem;
+  margin-bottom: 0.75rem;
+}
+
+.dh-name {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #1a130f;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.dh-tier-type {
+  display: inline-block;
+  background: #231a15;
+  color: #f3dfb3;
+  font-family: var(--font-condensed);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.75rem;
+  border-radius: 3px;
+  border: 1px solid #b88c3e;
+  white-space: nowrap;
+}
+
+.dh-desc {
+  font-family: var(--font-editorial);
+  font-style: italic;
+  font-size: 1.08rem;
+  line-height: 1.45;
+  color: #362a22;
+  margin: 0 0 0.55rem;
+}
+
+.dh-motives {
+  font-size: 0.94rem;
+  line-height: 1.45;
+  color: #211914;
+  margin: 0 0 0.95rem;
+}
+
+.dh-motives strong {
+  font-family: var(--font-condensed);
+  font-size: 0.96rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #16100d;
+}
+
+/* Official Stat Strip */
+.dh-stats-box {
+  background: rgba(43, 33, 27, 0.06);
+  border-top: 2px solid #2b211b;
+  border-bottom: 2px solid #2b211b;
+  padding: 0.75rem 0.9rem;
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.dh-stat-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1.35rem;
+  font-size: 0.95rem;
+  color: #1c1511;
+}
+
+.dh-stat-row + .dh-stat-row {
+  border-top: 1px solid rgba(43, 33, 27, 0.22);
+  padding-top: 0.55rem;
+}
+
+.dh-stat-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+}
+
+.dh-stat-label {
+  font-family: var(--font-condensed);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #3d2d22;
+}
+
+.dh-stat-val {
+  font-weight: 700;
+  color: #140f0c;
+}
+
+/* Interactive HP & Stress Checkboxes */
+.dh-boxes {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  flex-wrap: wrap;
+}
+
+.dh-pip {
+  width: 15px;
+  height: 15px;
+  border: 1.7px solid #2b211b;
+  border-radius: 2px;
+  background: #fdf9f0;
+  cursor: pointer;
+  padding: 0;
+  display: inline-grid;
+  place-items: center;
+  transition: background-color 0.12s ease, transform 0.12s ease;
+}
+
+.dh-pip:hover {
+  transform: scale(1.1);
+}
+
+.dh-pip.is-checked[data-kind="hp"] {
+  background: #a52a21;
+  border-color: #6b140e;
+}
+
+.dh-pip.is-checked[data-kind="stress"] {
+  background: #4e3b6e;
+  border-color: #2f2048;
+}
+
+.dh-pip.is-checked::after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  background: #fdf9f0;
+  border-radius: 1px;
+}
+
+.dh-exp-row {
+  font-size: 0.94rem;
+  color: #1d1612;
+}
+
+.dh-exp-row strong {
+  font-family: var(--font-condensed);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #3d2d22;
+}
+
+/* Features Section Divider */
+.dh-features-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0.9rem 0 0.85rem;
+}
+
+.dh-features-divider::before,
+.dh-features-divider::after {
+  content: "";
+  flex: 1;
+  height: 1.5px;
+  background: #8f6522;
+}
+
+.dh-features-divider span {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #4f3717;
+}
+
+.dh-features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.dh-feature {
+  padding-bottom: 0.65rem;
+  border-bottom: 1px dashed rgba(43, 33, 27, 0.18);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: #221914;
+}
+
+.dh-feature:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.dh-feature-head {
+  display: inline;
+}
+
+.dh-feature-name {
+  font-weight: 700;
+  color: #140f0c;
+}
+
+.dh-feature-kind {
+  font-style: italic;
+  font-weight: 600;
+  color: #6a4417;
+}
+
+.dh-feature-cost {
+  display: inline-block;
+  margin-left: 0.25rem;
+  padding: 0.05rem 0.42rem;
+  border-radius: 3px;
+  background: #2b211b;
+  color: #f3dfb3;
+  font-family: var(--font-condensed);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  vertical-align: 1px;
+}
+
+.dh-source-badge {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0.06rem 0.42rem;
+  border-radius: 3px;
+  background: rgba(143, 101, 34, 0.14);
+  border: 1px solid rgba(143, 101, 34, 0.35);
+  font-family: var(--font-condensed);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #5c4019;
+}
+
+.dh-card.hide-source .dh-source-badge {
+  display: none;
+}
+
+.dh-card-footnote {
+  margin-top: 0.9rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid rgba(43, 33, 27, 0.22);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  color: #5a483b;
+}
+
+/* Print ONLY the Official Daggerheart Stat Block */
+@media print {
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .codex-backdrop,
+  .topbar,
+  .breadcrumb-bar,
+  .dossier-sidebar,
+  .char-header,
+  #sec-lore,
+  #sec-conexoes,
+  #sec-observacoes,
+  .dh-toolbar,
+  .site-footer {
+    display: none !important;
+  }
+  .container,
+  .dossier-grid,
+  .dossier-main,
+  #sec-ficha {
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    background: transparent !important;
+  }
+  .section-head {
+    display: none !important;
+  }
+  .dh-card {
+    box-shadow: none !important;
+    page-break-inside: avoid;
+  }
+}
+
+@media (max-width: 600px) {
+  .dh-card {
+    padding: 1.1rem 1rem 1.25rem;
+  }
+}

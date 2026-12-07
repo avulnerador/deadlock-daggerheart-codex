@@ -1,0 +1,1718 @@
+{
+  "abrams": {
+    "name": "Abrams",
+    "hero_key": "hero_atlas",
+    "pt_br_hero_name": "Abrams",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "citadel_ability_bull_heal",
+        "en": "Siphon Life",
+        "pt_br": "Dreno de Vida",
+        "pt_br_desc": "Drena a vida de inimigos próximos, causando {g:citadel_inline_attribute:'SpiritDPS'}, e convertendo parte dele em {g:citadel_inline_attribute:'Heal'}.",
+        "pt_br_quip": "Drena a vida de inimigos próximos"
+      },
+      {
+        "slot": "2",
+        "ability_key": "citadel_ability_bull_charge",
+        "en": "Shoulder Charge",
+        "pt_br": "Investida Escapular",
+        "pt_br_desc": "Dá uma investida, {g:citadel_inline_attribute:'Pulling'} os heróis atingidos. Empurrar um inimigo contra uma parede aplica {g:citadel_inline_attribute:'Stun'}. <br><span class=\"diminish\">Colidir com um herói aumenta a velocidade da investida.</span>",
+        "pt_br_quip": "Avança para a luta, arrastando inimigos pelo caminho"
+      },
+      {
+        "slot": "3",
+        "ability_key": "citadel_ability_passive_beefy",
+        "en": "Infernal Resilience",
+        "pt_br": "Resiliência Infernal",
+        "pt_br_desc": "Ganha atributos defensivos adicionais. Sofrer dano concede {g:citadel_inline_attribute:'Regen'} temporária proporcional ao dano sofrido.",
+        "pt_br_quip": "Regenera parte do dano sofrido"
+      },
+      {
+        "slot": "4",
+        "ability_key": "citadel_ability_bull_leap",
+        "en": "Seismic Impact",
+        "pt_br": "Impacto Sísmico",
+        "pt_br_desc": "Salta nas alturas antes de aterrissar com força no chão, causando {g:citadel_inline_attribute:'SpiritDamage'} e {g:citadel_inline_attribute:'Stun'}.",
+        "pt_br_quip": "Esmaga os inimigos por cima, atordoando-os"
+      }
+    ]
+  },
+  "apollo": {
+    "name": "Apollo",
+    "hero_key": "hero_fencer",
+    "pt_br_hero_name": "Apollo",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_fencer_throwblade",
+        "en": "Disengaging Sigil",
+        "pt_br": "Emblema do Desengajamento",
+        "pt_br_desc": "Desenha um emblema à sua frente e então <span class=\"highlight\">salta para trás</span> enquanto ele explode, causando <span class=\"highlight\">dano e desaceleração</span> aos inimigos que forem pegos no seu raio.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_fencer_riposte",
+        "en": "Riposte",
+        "pt_br": "Riposte",
+        "pt_br_desc": "Prepara-se para <span class=\"highlight\">defletir</span> todo dano de <span class=\"highlight\">habilidades<span class=\"highlight\"> e de <span class=\"highlight\">golpes</span> que fosse sofrer. Ao defletir com sucesso, torna-se temporariamente <span class=\"highlight\">invulnerável</span> e ganha a habilidade de avançar até qualquer herói inimigo cujo ataque você defletiu. Ao atingir um deles, causa {g:citadel_inline_attribute:'SpiritDamage'}, empurra-o para trás, aplica {g:citadel_inline_attribute:'Slow'} e impede o <span class=\"highlight\">uso de vigor</span>.<br><br>Enquanto estiver defletindo, <span class=\"highlight\">balas</span> são defletidas na direção do atacante.<br><br><span class=\"diminish\">Pressione {g:citadel_binding:'Ability2'} para contra-atacar.<br>Balas defletidas não acionam o contra-ataque.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_fencer_lunge",
+        "en": "Flawless Advance",
+        "pt_br": "Investida Impecável",
+        "pt_br_desc": "Executa uma série de investidas em qualquer direção, desferindo estocadas perfurantes à sua frente. Segure a tecla da habilidade para atrasar o ataque; quanto maior o atraso, maior o dano. Soltar a tecla no <span class=\"highlight\">momento perfeito</span> causa o <span class=\"highlight\">dano máximo</span>.<br><br><span class=\"diminish\">Pressione {g:citadel_binding:'Ability3'} para usar novamente.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_fencer_ultimate",
+        "en": "Itani Lo Sahn",
+        "pt_br": "Itani Lo Sahn",
+        "pt_br_desc": "Carrega e realiza um corte de longo alcance. Os inimigos atingidos <span class=\"highlight\">não podem realizar ações nem ser curados</span>, agindo em câmera lenta. Quando a maldição acabar, eles sofrem <span class=\"highlight\">dano devastador</span>, e inimigos com menos da metade da vida sofrem dano adicional.<br><br><span class=\"diminish\">Apollo fica invulnerável e os inimigos sofrem dano reduzido enquanto estiverem amaldiçoados.<br><br>Segure {g:citadel_binding:'Ability4'} ou {g:citadel_binding:'Attack'} para atrasar o corte.</span>",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "baba": {
+    "name": "Baba",
+    "hero_key": "hero_baba",
+    "pt_br_hero_name": "Baba",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_baba_bubbling_brew",
+        "en": "Threadsap",
+        "pt_br": "Fios Sugadores",
+        "pt_br_desc": "Tece um fio desregular que segue a sua mira antes de explodir ao longo do caminho percorrido, causando {g:citadel_inline_attribute:'SpiritDamage'} e roubando o {g:citadel_inline_attribute:'Spirit'} de inimigos, que é multiplicado quando estiver com Baba.<br><br>Enquanto estiver com {g:citadel_inline_attribute:'Spirit'} roubado, Baba causa {g:citadel_inline_attribute:'BonusSpiritDamage'} com cada bala.",
+        "pt_br_quip": "Fios Sugadores"
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_baba_bench_run",
+        "en": "Granny Long Legs",
+        "pt_br": "Pernocas da Vovó",
+        "pt_br_desc": "As pernas do seu banco se estendem, concedendo {g:citadel_inline_attribute:'BonusMoveSpeed'}, pulos mais altos, <span class=\"highlight\">resistência a malefícios</span> e <span class=\"highlight\">resistência a golpes</span>.<br><br><span class=\"diminish\">Golpe leve:</span> dá um <span class=\"highlight\">chute</span> que empurra os inimigos para trás e causa {g:citadel_inline_attribute:'SpiritDamage'}.<br><span class=\"diminish\">Golpe pesado:</span> dá um <span class=\"highlight\">salto bomba</span> que aplica {g:citadel_inline_attribute:'KnockUp'} e {g:citadel_inline_attribute:'Slow'}, além de causar {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Segure {g:citadel_binding:'Crouch'} para carregar um pulo impulsionado e solte para pular.</span>",
+        "pt_br_quip": "Pernocas da Vovó: pula alto e chuta qualquer um por perto com pernas espiritualizadas."
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_baba_hexing_brew",
+        "en": "Baba's Brew",
+        "pt_br": "Bebidinha da Baba",
+        "pt_br_desc": "Prepara um bule de chá que aplica um efeito em área quando jogado, alternando aleatoriamente durante o preparo entre uma {g:citadel_inline_attribute:'CombatBarrier'} calmante, {g:citadel_inline_attribute:'Silence'} ou uma queimadura que causa {g:citadel_inline_attribute:'SpiritDPS'} e reduz a {g:citadel_inline_attribute:'SpiritResist'}.<br><br>Pressione {g:citadel_binding:'ADS'} para pausar ou retomar o preparo.",
+        "pt_br_quip": "Prepara o chá especial da Baba, e então o arremessa para incendiar ou silenciar inimigos, ou proteger aliados."
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_baba_ultimate_2",
+        "en": "Feed The Birds",
+        "pt_br": "Alimentar os Pássaros",
+        "pt_br_desc": "Cobre os alvos na sua frente com <span class=\"highlight\">pão</span>, adicionando uma {g:citadel_inline_attribute:'Slow'} cumulativa.<br><br>Ao término da canalização, ocorre um pombardeio contra os alvos, causando {g:citadel_inline_attribute:'SpiritDamage'} e transformando cada um deles em um <span class=\"highlight\">pombo</span>. O dano e a duração aumentam conforme a quantidade de pães.",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "bebop": {
+    "name": "Bebop",
+    "hero_key": "hero_bebop",
+    "pt_br_hero_name": "Bebop",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "citadel_ability_uppercut",
+        "en": "Exploding Uppercut",
+        "pt_br": "Soco Explosivo",
+        "pt_br_desc": "Causa {g:citadel_inline_attribute:'MeleeDamage'} e aplica um {g:citadel_inline_attribute:'KnockBack'} aos inimigos próximos. <br><br>Ao aterrissarem, eles causam {g:citadel_inline_attribute:'SpiritDamage'} e aplicam {g:citadel_inline_attribute:'ReducedFireRate'} a outros inimigos próximos. <br><br><span class=\"diminish\">O Soco Explosivo pode ser usado em aliados.</br>",
+        "pt_br_quip": "Soca alguém para longe"
+      },
+      {
+        "slot": "2",
+        "ability_key": "citadel_ability_sticky_bomb",
+        "en": "Sticky Bomb",
+        "pt_br": "Bomba Pegajosa",
+        "pt_br_desc": "Gruda uma bomba que explode após um breve atraso, causando {g:citadel_inline_attribute:'SpiritDamage'} aos inimigos próximos. <br><br>Caso a bomba atinja ou mate um herói, <span class=\"highlight\">aumenta permanentemente o dano</span> da Bomba Pegajosa.<br><br><span class=\"diminish\">Os acúmulos diminuem pela metade após 60 acertos e 7 vítimas.</span>",
+        "pt_br_quip": "Gruda uma bomba em um inimigo"
+      },
+      {
+        "slot": "3",
+        "ability_key": "citadel_ability_hook",
+        "en": "Grapple Arm",
+        "pt_br": "Garra",
+        "pt_br_desc": "Estende uma mão mecânica que {g:citadel_inline_attribute:'Pulls'} o primeiro personagem atingido, trazendo-o até você. <br><br><span class=\"diminish\">A Garra pode ser usada em aliados.</br>",
+        "pt_br_quip": "Puxa um alvo até você"
+      },
+      {
+        "slot": "4",
+        "ability_key": "citadel_ability_bebop_laser_beam",
+        "en": "Hyper Beam",
+        "pt_br": "Hiper-Raio",
+        "pt_br_desc": "Canaliza um poderoso feixe de energia que causa {g:citadel_inline_attribute:'SpiritDamage'} e aplica {g:citadel_inline_attribute:'Slow'}.",
+        "pt_br_quip": "Dispara um raio com dano gigantesco"
+      }
+    ]
+  },
+  "billy": {
+    "name": "Billy",
+    "hero_key": "hero_punkgoat",
+    "pt_br_hero_name": "Billy",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_punkgoat_ult",
+        "en": "Bashdown",
+        "pt_br": "Tacada",
+        "pt_br_desc": "Bate o seu taco no chão, {g:citadel_inline_attribute:'Pulling'} os inimigos consigo e causando {g:citadel_inline_attribute:'MeleeDamage'}.<br><br>A batida cria uma onda de choque que causa {g:citadel_inline_attribute:'SpiritDamage'} e aplica {g:citadel_inline_attribute:'KnockUp'}.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_punkgoat_goatflip",
+        "en": "Rising Ram",
+        "pt_br": "Chifrada",
+        "pt_br_desc": "Investe com a cabeça contra um inimigo e <span class=\"highlight\">lança-o para cima junto a Billy.</span><br><br><span class=\"diminish\">Reduz a recarga em 50% ao atingir um inimigo.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_punkgoat_blasted",
+        "en": "Blasted",
+        "pt_br": "Alterado",
+        "pt_br_desc": "<span class=\"diminish\">Passiva:</span> acertar golpes <span class=\"highlight\">restaura munição</span> e deixa o inimigo <span class=\"highlight_special\">ferrado</span> por 7s.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_punkgoat_tether",
+        "en": "Chain Gang",
+        "pt_br": "Acorrentados",
+        "pt_br_desc": "Acorrenta a você os inimigos próximos. Os inimigos acorrentados <span class=\"highlight\">não podem usar habilidades de movimentação</span> e sofrem uma forte {g:citadel_inline_attribute:'Slow'} ao puxar as correntes.<br><br>Após um atraso, <span class=\"highlight\">puxa todos na sua direção</span> e causa {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">A corrente é quebrada caso você perca visão por um breve período.</span>",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "calico": {
+    "name": "Calico",
+    "hero_key": "hero_nano",
+    "pt_br_hero_name": "Calico",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_nano_clustergrenade",
+        "en": "Gloom Bombs",
+        "pt_br": "Bombas Apáticas",
+        "pt_br_desc": "Lança um grupo de bombas que explodem após um atraso, causando {g:citadel_inline_attribute:'SpiritDamage'}.<br><br><span class=\"diminish\">Os inimigos atingidos por múltiplas bombas sofrem 65% de dano.</span>",
+        "pt_br_quip": "Lança um grupo de bombas"
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_nano_dash",
+        "en": "Leaping Slash",
+        "pt_br": "Salto Cortante",
+        "pt_br_desc": "Avança para a frente e então corta todos os inimigos em um círculo, causando {g:citadel_inline_attribute:'MeleeDamage'}. <br><br>Caso a habilidade atinja ao menos um herói, {g:citadel_inline_attribute:'Heal'} uma pequena quantia de vida.",
+        "pt_br_quip": "Avança para a frente e corta os inimigos"
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_nano_catform",
+        "en": "Ava",
+        "pt_br": "Ava",
+        "pt_br_desc": "Desvanece nas sombras e possui Ava. Você ganha {g:citadel_inline_attribute:'BonusMoveSpeed'} crescente e torna-se <Panel class=\"AbilityPropertyIcon prop_invisible\"> <span class=\"highlight\">oculta no minimapa</span>. <br><br><span class=\"diminish\">Sofrer dano de um herói inimigo redefine a velocidade de movimento adicional e coloca Ava em uma breve recarga.</span>",
+        "pt_br_quip": "Assume o controle de Ava"
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_nano_shadow_pulse",
+        "en": "Return to Shadows",
+        "pt_br": "Retornar às Sombras",
+        "pt_br_desc": "Desvanece nas sombras instantaneamente, tornando-se <span class=\"highlight\">inalvejável</span>, ganhando {g:citadel_inline_attribute:'BonusMoveSpeed'} e causando {g:citadel_inline_attribute:'SpiritDamage'}. <br><br>Após um breve atraso, retorna das sombras, causando {g:citadel_inline_attribute:'SpiritDamage'} novamente.",
+        "pt_br_quip": "Desvanece nas sombras, acelerando o movimento e causando dano com atraso"
+      }
+    ]
+  },
+  "celeste": {
+    "name": "Celeste",
+    "hero_key": "hero_unicorn",
+    "pt_br_hero_name": "Celeste",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_unicorn_radiantblast",
+        "en": "Light Eater",
+        "pt_br": "Fome de Luz",
+        "pt_br_desc": "Dispara um clarão de luz em um cone à sua frente, causando dano aos inimigos atingidos. Inimigos atingidos sofrem {g:citadel_inline_attribute:'SpiritDamage'} quando atacados por Celeste, que também recebe <span class=\"highlight\">roubo de vida espiritual</span>.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_unicorn_prismaticguard",
+        "en": "Dazzling Trick",
+        "pt_br": "Truque Deslumbrante",
+        "pt_br_desc": "Cerca-se em um prisma protetor. Caso o prisma seja destruído, os inimigos próximos são silenciados e sofrem dano proporcional à vida inicial da barreira.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_unicorn_luminousstrike",
+        "en": "Radiant Daggers",
+        "pt_br": "Adagas Radiantes",
+        "pt_br_desc": "Invoca um feixe de luz do céu. Após um breve atraso, o feixe será formado em uma explosão que causa {g:citadel_inline_attribute:'SpiritDamage'} a todos os alvos na área.<br><br> Celeste recebe um benefício acumulável que aumenta o seu dano espiritual sempre que isso atingir um herói inimigo.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_unicorn_dazzlingorb",
+        "en": "Shining Wonder",
+        "pt_br": "Maravilha Brilhante",
+        "pt_br_desc": "Lança um orbe de luz mortal que causa {g:citadel_inline_attribute:'SpiritDamage'}, aplica {g:citadel_inline_attribute:'Slow'} e reduz a <span class=\"highlight\">distância de avanços</span> no impacto. O orbe então salta para os inimigos no alcance. Não havendo alvos, o orbe permanecerá no alvo atual por um breve período enquanto busca alvos.<br><br><span class=\"diminish\">Prioriza heróis inimigos ao escolher alvos.</span>",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "deadman-danny": {
+    "name": "Deadman Danny",
+    "hero_key": "hero_deadpack",
+    "pt_br_hero_name": "Danny Defunto",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_deadpack_chargeblast",
+        "en": "Strix Salvo",
+        "pt_br": "Rajada Agourenta",
+        "pt_br_desc": "Lança uma <span class=\"highlight\">rajada de mísseis espirituais que se fixam no chão ao longo de uma linha</span>. Os mísseis explodem após um atraso ou ao detectar um inimigo, causando {g:citadel_inline_attribute:'SpiritDamage'} e <span class=\"highlight\">marcando</span> o alvo.<br><br>Acertar um inimigo marcado com um disparo carregado consome uma marca para causar {g:citadel_inline_attribute:'BonusSpiritDamage'} e aplicar uma {g:citadel_inline_attribute:'Slow'} desvanecente.<br><br><span class=\"diminish\">Segure e arraste para selecionar o ângulo.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_deadpack_rocketeer",
+        "en": "Chimera Mk1",
+        "pt_br": "Quimera V1",
+        "pt_br_desc": "Segure {g:citadel_binding:'Mantle'} para voar, acumulando calor. Ao atingir o nível máximo de calor, a sua mochila a jato começará a superaquecer.<br><br><span class=\"diminish\">Superaquecimento:</span> após um pequeno atraso, <span class=\"highlight\">mergulha em direção ao chão</span>. Ao atingir o solo, cria uma explosão que <span class=\"highlight\">causa dano</span> e desloca você e os inimigos próximos. Se nenhum herói for atingido, você se atordoa. Pressione {g:citadel_binding:'Ability2'} para antecipar o mergulho.<br><br><span class=\"diminish\">Esfriamento:</span> após superaquecer, a mochila não pode ser usada até o esfriamento completo.<br><br><span class=\"small_diminish\">Desacelerações afetam você enquanto estiver no ar. Você sempre explode ao morrer.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_deadpack_flamethrower",
+        "en": "Jettison Fuel",
+        "pt_br": "Alijar Combustível",
+        "pt_br_desc": "Espirra combustível, causando {g:citadel_inline_attribute:'WeaponDPS'} e destruindo {g:citadel_inline_attribute:'BulletResist'}, culminando numa <span class=\"highlight\">grande explosão</span> que causa {g:citadel_inline_attribute:'SpiritDamage'} e arremessa você para trás.<br><br>Dissipa o calor da mochila a jato enquanto causa dano.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_deadpack_ultimate",
+        "en": "Close The Deal",
+        "pt_br": "Fechar Negócio",
+        "pt_br_desc": "<span class=\"highlight\">Agarra um inimigo</span> para lhe dar uma demonstração prática, voando alto pelos ares antes de aterrissarem com força no chão.<br><br>Você e o interessado sofrem {g:citadel_inline_attribute:'SpiritDPS'} durante a queda, mais {g:citadel_inline_attribute:'SpiritDamage'} no impacto. O dano é maior em inimigos com <span class=\"highlight\">menos de 50% de vida</span>.",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "drifter": {
+    "name": "Drifter",
+    "hero_key": "hero_drifter",
+    "pt_br_hero_name": "Andarilho",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "drifter_blood_blast",
+        "en": "Rend",
+        "pt_br": "Lacerar",
+        "pt_br_desc": "Desfere as suas garras contra os inimigos em um cone na sua frente, causando {g:citadel_inline_attribute:'SpiritDamage'}. Caso o inimigo esteja <span class=\"highlight\">muito perto</span>, causa {g:citadel_inline_attribute:'MeleeDamage'} adicional.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "drifter_shadow_mark",
+        "en": "Stalker's Mark",
+        "pt_br": "Marca do Perseguidor",
+        "pt_br_desc": "Lança uma maldição que marca o primeiro alvo atingido e o faz sangrar, causando {g:citadel_inline_attribute:'SpiritDPS'}. <br><br>Enquanto o inimigo estiver sangrando, você pode reativar a Marca do Perseguidor para <span class=\"highlight\">se teletransportar para trás dele</span> instantaneamente.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_drifter_hunger",
+        "en": "Bloodscent",
+        "pt_br": "Cheiro de Sangue",
+        "pt_br_desc": "When enemy heroes are <span class=\"highlight\">low on health</span> you deal <span class=\"highlight\">amplified damage</span> against them. These enemies leave a <span class=\"highlight\">lingering blood trail</span> as they move.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "drifter_darkness",
+        "en": "Eternal Night",
+        "pt_br": "Noite Eterna",
+        "pt_br_desc": "Envolve os heróis inimigos próximos nas trevas, <span class=\"highlight\">limitando drasticamente as suas visões das demais unidades</span>. Os inimigos afetados são revelados brevemente para você e são considerados <span class=\"highlight\">isolados</span> nesse período.<br><br>Você ganha {g:citadel_inline_attribute:'BonusSprintSpeed'}.",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "dynamo": {
+    "name": "Dynamo",
+    "hero_key": "hero_dynamo",
+    "pt_br_hero_name": "Dínamo",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "citadel_ability_stomp",
+        "en": "Kinetic Pulse",
+        "pt_br": "Pulso Cinético",
+        "pt_br_desc": "Libera um pulso de energia que viaja pelo chão, causando {g:citadel_inline_attribute:'SpiritDamage'} e aplicando um {g:citadel_inline_attribute:'KnockUp'}.",
+        "pt_br_quip": "Libera um pulso no chão que lança os inimigos no ar"
+      },
+      {
+        "slot": "2",
+        "ability_key": "citadel_ability_void_sphere",
+        "en": "Quantum Entanglement",
+        "pt_br": "Emaranhamento Quântico",
+        "pt_br_desc": "Torna-se <span class=\"highlight\">inalvejável</span> brevemente enquanto teletransporta-se para o ponto-alvo. Restaura vigor ao usar. <br><br><span class=\"highlight\">{g:citadel_binding:'AltCast'}</span>: traz os aliados próximos consigo.",
+        "pt_br_quip": "Desaparece e reaparece no espaço-tempo"
+      },
+      {
+        "slot": "3",
+        "ability_key": "citadel_ability_nikuman",
+        "en": "Rejuvenating Aurora",
+        "pt_br": "Aurora Revigorante",
+        "pt_br_desc": "Enquanto canaliza, <span class=\"highlight\">restaura a sua vida e a de aliados próximos</span>.<br><span class=\"diminish\">Você pode avançar e golpear sem interromper a canalização.</span>",
+        "pt_br_quip": "Cura você e aqueles ao seu redor"
+      },
+      {
+        "slot": "4",
+        "ability_key": "citadel_ability_self_vacuum",
+        "en": "Singularity",
+        "pt_br": "Singularidade",
+        "pt_br_desc": "Cria uma singularidade nas suas mãos, causando {g:citadel_inline_attribute:'SpiritDPS'}, aplicando {g:citadel_inline_attribute:'Stun'} e <span class=\"highlight\">puxando</span> os inimigos próximos.",
+        "pt_br_quip": "Puxa e atordoa a equipe inimiga"
+      }
+    ]
+  },
+  "graves": {
+    "name": "Graves",
+    "hero_key": "hero_necro",
+    "pt_br_hero_name": "Mortícia",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_necro_hauntingskull",
+        "en": "Jar of Dead",
+        "pt_br": "Frasco dos Mortos",
+        "pt_br_desc": "<span class=\"diminish\">Passiva:</span> colhe a <span class=\"highlight\">morte</span> de qualquer unidade que morrer por perto, armazenando-a no seu Frasco dos Mortos.<br><br><span class=\"diminish\">Ativa:</span> arremessa um frasco para invocar <span class=\"highlight\">caveiras</span> que causam {g:citadel_inline_attribute:'SpiritDamage'} repetidamente a inimigos. <br><br>As caveiras seguem você se não houver inimigos próximos e priorizam o alvo da sua arma.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_necro_zombiewall",
+        "en": "Grasping Hands",
+        "pt_br": "Mãos Pegajosas",
+        "pt_br_desc": "Desenterra uma fileira de mãos pegajosas, invocando um <span class=\"highlight\">ghoul</span> e deixando uma fenda para trás. Os inimigos que atravessarem a fenda sofrem {g:citadel_inline_attribute:'SpiritDamage'} e são <panel class=\"InlineAttributeIcon Immobilize\" replacechar=\"_\"><span class=\"InlineAttributeName Immobilize\">imobilizados</span>.<br><br><span class=\"diminish\">Use o disparo alternativo {g:citadel_binding:'AltCast'} para girar a fenda 90°.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_necro_fear",
+        "en": "Essence Theft",
+        "pt_br": "Roubo de Essência",
+        "pt_br_desc": "A sua arma rouba {g:citadel_inline_attribute:'WeaponDamage'} e {g:citadel_inline_attribute:'SpiritResist'} ao longo do tempo, até um valor máximo por alvo.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_necro_gravestone",
+        "en": "Borrowed Decree",
+        "pt_br": "Decreto Emprestado",
+        "pt_br_desc": "",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "grey-talon": {
+    "name": "Grey Talon",
+    "hero_key": "hero_orion",
+    "pt_br_hero_name": "Garra Cinza",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_charged_shot",
+        "en": "Charged Shot",
+        "pt_br": "Flecha Carregada",
+        "pt_br_desc": "<span class=\"highlight\">Carrega uma flechada poderosa</span> que atravessa inimigos. Segure {g:citadel_binding:'Ability1'} ou {g:citadel_binding:'Attack'} para segurar a flecha até soltar.",
+        "pt_br_quip": "Carrega uma flechada de longo alcance"
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_power_jump",
+        "en": "Rain of Arrows",
+        "pt_br": "Chuva de Flechas",
+        "pt_br_desc": "Lança você no ar, permitindo planar brevemente. Enquanto estiver no ar, você ganha <span class=\"highlight\">dano bélico</span> e <span class=\"highlight\">disparos múltiplos</span> para a sua arma.<br>{g:citadel_binding:'AltCast'}faz pular mais baixo.<br>Pressione{g:citadel_binding:'Mantle'}para cancelar a planagem.",
+        "pt_br_quip": "Pula alto no ar e dispara múltiplas flechas"
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_immobilize_trap",
+        "en": "Spirit Snare",
+        "pt_br": "Armadilha Espiritual",
+        "pt_br_desc": "<span class=\"highlight\">Lança uma armadilha</span> que se arma sozinha. Quando estiver armada, ela será acionada no momento em que um inimigo entrar no seu raio, aplicando uma <span class=\"highlight\">maldição e desaceleração de movimento</span> que <span class=\"highlight\">interrompe, silencia, desarma</span> e <span class=\"highlight\">impede o uso de itens</span>.<br>Atinja a armadilha com uma Flecha Carregada para acioná-la antecipadamente, com raio amplificado.",
+        "pt_br_quip": "Posiciona uma armadilha que restringe a movimentação dos inimigos"
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_guided_arrow",
+        "en": "Guided Owl",
+        "pt_br": "Coruja Guiada",
+        "pt_br_desc": "Após 1.5s, <span class=\"highlight\">envia uma coruja espiritual controlável</span> que explode no impacto, <span class=\"highlight\">causando dano e atordoamento</span> aos inimigos. Segure{g:citadel_binding:'MoveForward'}para acelerar a coruja.<br>Pressione{g:citadel_binding:'Mantle'}para explodir instantaneamente. Concede <span class=\"highlight\">poder espiritual permanente</span> por herói inimigo morto pela Coruja Guiada.",
+        "pt_br_quip": "Comanda a sua coruja para causar dano a inimigos distantes"
+      }
+    ]
+  },
+  "haze": {
+    "name": "Haze",
+    "hero_key": "hero_haze",
+    "pt_br_hero_name": "Bruma",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_sleep_dagger",
+        "en": "Sleep Dagger",
+        "pt_br": "Adaga Tranquilizante",
+        "pt_br_desc": "Lança uma adaga que <span class=\"highlight\">causa dano</span> e <span class=\"highlight\">adormece</span> o alvo. O sono é interrompido precocemente caso o alvo sofra dano. Lançar uma adaga não quebra a sua invisibilidade. A Adaga Tranquilizante não interrompe habilidades canalizadas de inimigos.",
+        "pt_br_quip": "Coloca um inimigo para dormir"
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_smoke_bomb",
+        "en": "Smoke Bomb",
+        "pt_br": "Bomba de Fumaça",
+        "pt_br_desc": "Desaparece de vista, tornando-se <span class=\"highlight\">invisível</span> e ganhando <span class=\"highlight\">velocidade de corrida</span>. Atacar interrompe a invisibilidade, mas usar itens não. Visível para inimigos próximos.",
+        "pt_br_quip": "Desaparece de vista"
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_stacking_damage",
+        "en": "Fixation",
+        "pt_br": "Obsessão",
+        "pt_br_desc": "Atirar contra um alvo <span class=\"highlight\">aumenta o seu dano balístico contra ele</span>. Ganha um <span class=\"highlight\">acúmulo</span> por bala atingida, três caso seja na cabeça.",
+        "pt_br_quip": "Causa dano balístico crescente contra um alvo"
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_bullet_flurry",
+        "en": "Bullet Dance",
+        "pt_br": "Dança das Balas",
+        "pt_br_desc": "Inicia uma rajada, <span class=\"highlight\">disparando a sua arma</span> contra inimigos próximos com <span class=\"highlight\">precisão perfeita</span> e <span class=\"highlight\">dano balístico</span> adicional.",
+        "pt_br_quip": "Dispara uma rajada de balas ao seu redor"
+      }
+    ]
+  },
+  "holliday": {
+    "name": "Holliday",
+    "hero_key": "hero_astro",
+    "pt_br_hero_name": "Holliday",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_explosive_barrel",
+        "en": "Powder Keg",
+        "pt_br": "Barril de Pólvora",
+        "pt_br_desc": "Lança um barril que explode após um atraso, causando {g:citadel_inline_attribute:'SpiritDamage'}, <span class=\"highlight\">incendiando os inimigos</span> e aplicando um {g:citadel_inline_attribute:'KnockUp'}.<br><br>O barril pode explodir mais cedo ao ser <span class=\"highlight\">baleado</span>, <span class=\"highlight\">golpeado</span> ou <span class=\"highlight\">detonado por outro barril</span>.<br><br><span class=\"diminish\">As chamas são acumuláveis, portanto, a queima de mais de um barril causa o dano combinado deles.<br>Use o disparo alternativo para posicionar o barril na frente de Holliday.</span>",
+        "pt_br_quip": "Lança um barril que explode ao ser baleado"
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_bounce_pad",
+        "en": "Bounce Pad",
+        "pt_br": "Saltador",
+        "pt_br_desc": "Posiciona um Saltador no chão que <span class=\"highlight\">lança qualquer herói que pisar nele</span>.<br><br>Você <span class=\"highlight\">explode</span> ao aterrissar, causando <Panel class=\"AbilityPropertyIcon prop_tech_damage\"> <span class=\"highlight_spirit\">dano espiritual</span> aos inimigos próximos.<br><br><span class=\"diminish\">Só é possível causar uma explosão por pessoa por Saltador.</span>",
+        "pt_br_quip": "Lança você e os demais no ar"
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_crackshot",
+        "en": "Crackshot",
+        "pt_br": "Tirando o Chapéu",
+        "pt_br_desc": "Tiros na cabeça causam <Panel class=\"AbilityPropertyIcon prop_bullet_damage\"> <span class=\"highlight_courage\">dano balístico</span> adicional e aplicam uma <Panel class=\"AbilityPropertyIcon prop_slow\"> <span class=\"highlight\">desaceleração de movimento desvanecente</span>. Esse efeito ocorre apenas quando a habilidade não estiver sob recarga. <br><br>O tempo de recarga é reduzido em 50% ao atingir não heróis.<br><span class=\"diminish\">O dano desta habilidade não é afetado pela distância e não é aplicado em objetivos.</span>",
+        "pt_br_quip": "Aumenta o dano causado com tiros na cabeça"
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_gravity_lasso",
+        "en": "Spirit Lasso",
+        "pt_br": "Laço Espiritual",
+        "pt_br_desc": "Lança o seu laço, causando {g:citadel_inline_attribute:'SpiritDamage'}, {g:citadel_inline_attribute:'Pulling'} e aplicando {g:citadel_inline_attribute:'Stun'}.<br>Usar um Saltador prolonga a duração do Laço Espiritual.",
+        "pt_br_quip": "Enlaça um inimigo e arrasta-o atrás de você"
+      }
+    ]
+  },
+  "infernus": {
+    "name": "Infernus",
+    "hero_key": "hero_inferno",
+    "pt_br_hero_name": "Infernus",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_incendiary_projectile",
+        "en": "Napalm",
+        "pt_br": "Napalm",
+        "pt_br_desc": "Cospe uma mistura incendiária, causando {g:citadel_inline_attribute:'SpiritDamage'}, aplicando {g:citadel_inline_attribute:'Slow'} e encharcando os alvos em <span class=\"highlight\">napalm</span>.",
+        "pt_br_quip": "Derrama um napalm que amplifica o seu dano"
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_flame_dash",
+        "en": "Flame Dash",
+        "pt_br": "Avanço Flamejante",
+        "pt_br_desc": "Avança para a frente, ganhando {g:citadel_inline_attribute:'SlowResistance'} enquanto deixa um rastro flamejante que causa {g:citadel_inline_attribute:'SpiritDPS'}. <br><br><span class=\"diminish\">Segure{g:citadel_binding:'MoveForward'}durante o uso da habilidade para aumentar a sua velocidade.",
+        "pt_br_quip": "Avança para a frente, deixando um rastro de chamas para trás"
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_afterburn",
+        "en": "Afterburn",
+        "pt_br": "Incendiar",
+        "pt_br_desc": "As suas balas aplicam um efeito aos inimigos que, quando carregado, os incendeia. Os alvos incendiados sofrem {g:citadel_inline_attribute:'SpiritDPS'}. <br><br><span class=\"diminish\">As habilidades reiniciam a duração do efeito para a duração base, e disparos o prolongam.</span>",
+        "pt_br_quip": "Atirar em inimigos os incendeia"
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_fire_bomb",
+        "en": "Concussive Combustion",
+        "pt_br": "Combustão Contusiva",
+        "pt_br_desc": "Transforma-se em uma bomba viva, causando {g:citadel_inline_attribute:'SpiritDamage'} e aplicando {g:citadel_inline_attribute:'Stun'} a todos os inimigos próximos após um atraso.<br><br><span class=\"diminish\">A habilidade não pode ser interrompida.</span>",
+        "pt_br_quip": "Atordoa todos os inimigos próximos após um breve atraso"
+      }
+    ]
+  },
+  "ivy": {
+    "name": "Ivy",
+    "hero_key": "hero_tengu",
+    "pt_br_hero_name": "Hera",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "citadel_ability_tengu_urn",
+        "en": "Entangling Thorns",
+        "pt_br": "Espinhos Enredantes",
+        "pt_br_desc": "Invoca um campo de espinhos sufocantes, que <span class=\"highlight\">causam dano</span> e <span class=\"highlight\">desaceleram</span> inimigos no seu raio.",
+        "pt_br_quip": "Causa dano e desacelera inimigos na área"
+      },
+      {
+        "slot": "2",
+        "ability_key": "citadel_ability_tangotether",
+        "en": "Kudzu Connection",
+        "pt_br": "Conexão Puerária",
+        "pt_br_desc": "Conecta-se a um aliado próximo para ganhar benefícios, <span class=\"highlight\">cura replicada</span> e ignorar a penalidade de movimento ao atirar.<br><span class=\"diminish\"><br>Receba 50% dos benefícios sem uma conexão.<br>A conexão requer linha de visão.</span>",
+        "pt_br_quip": "Fortalece você e um aliado próximo"
+      },
+      {
+        "slot": "3",
+        "ability_key": "citadel_ability_tengu_stone_form",
+        "en": "Stone Form",
+        "pt_br": "Forma de Pedra",
+        "pt_br_desc": "Transforma-se em uma <span class=\"highlight\">estátua de pedra</span> e esmaga o chão, <span class=\"highlight\">causando dano e atordoamento</span> aos inimigos próximos. Cura você proporcionalmente à sua vida máxima.",
+        "pt_br_quip": "Transforma-se em uma estátua de pedra e atordoa inimigos próximos"
+      },
+      {
+        "slot": "4",
+        "ability_key": "citadel_ability_tengu_airlift",
+        "en": "Air Drop",
+        "pt_br": "Entrega Aérea",
+        "pt_br_desc": "<span class=\"highlight\">Agarra um aliado</span> e <span class=\"highlight\">alça voo</span> com ele. Largue o aliado para causar uma explosão de {g:citadel_inline_attribute:'SpiritDamage'}. Aumenta o dano causado por você e pelo aliado ao término do voo.<span class=\"diminish\"><br><br>Tempo de recarga reduzido em 30% ao usar em aliados.<br>Sofrer dano desativa o uso da habilidade brevemente.<br>Enquanto estiver sendo carregado, o aliado não pode atacar e causa -20% de dano.</span>",
+        "pt_br_quip": "Morte aérea! Voe e largue um aliado em inimigos"
+      }
+    ]
+  },
+  "kelvin": {
+    "name": "Kelvin",
+    "hero_key": "hero_kelvin",
+    "pt_br_hero_name": "Kelvin",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_ice_grenade",
+        "en": "Frost Grenade",
+        "pt_br": "Granada Congelante",
+        "pt_br_desc": "Lança uma granada que explode em uma nuvem gélida que {g:citadel_inline_attribute:'Heals'} os aliados e causa {g:citadel_inline_attribute:'SpiritDamage'} e <span class=\"highlight\">redução da velocidade de movimento</span> aos inimigos.",
+        "pt_br_quip": "Causa dano e desacelera inimigos"
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_icepath",
+        "en": "Ice Path",
+        "pt_br": "Caminho de Gelo",
+        "pt_br_desc": "Kelvin cria uma <span class=\"highlight\">trilha flutuante</span> de gelo e neve que concede aceleração de movimento para a sua equipe. Kelvin ganha 60% de resistência a desacelerações durante a habilidade. Os inimigos também podem caminhar pela trilha. <br>Pressione {g:citadel_binding:'Roll'} / {g:citadel_binding:'Crouch'} para subir ou descer durante o Caminho de Gelo.",
+        "pt_br_quip": "Percorre uma trilha flutuante de gelo"
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_icebeam",
+        "en": "Arctic Beam",
+        "pt_br": "Feixe Ártico",
+        "pt_br_desc": "Dispara energia congelada na sua frente, <span class=\"highlight\">causando dano aos alvos</span>, e progressivamente aumentando o seu dano e reduzindo a <span class=\"highlight\">velocidade de movimento</span> e a <span class=\"highlight\">taxa de disparo</span> deles conforme são atingidos pelo feixe. Você tem movimentação desacelerada durante o Feixe Ártico. O feixe também pode colher almas.",
+        "pt_br_quip": "Aplica uma desaceleração crescente"
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_ice_dome",
+        "en": "Frozen Shelter",
+        "pt_br": "Abrigo Gélido",
+        "pt_br_desc": "Alveja você ou um herói, congelando o ar e criando um <span class=\"highlight\">domo impenetrável</span> ao redor do alvo. Aliados que estiverem no domo ganham {g:citadel_inline_attribute:'Regen'} rápida, enquanto inimigos são <span class=\"highlight\">desacelerados</span>. <br><br><span class=\"diminish\">Os objetivos ficam invulneráveis e congelados sob o Abrigo Gélido.</span>",
+        "pt_br_quip": "Cria um domo impenetrável de cura"
+      }
+    ]
+  },
+  "lady-geist": {
+    "name": "Lady Geist",
+    "hero_key": "hero_ghost",
+    "pt_br_hero_name": "Lady Geist",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_blood_bomb",
+        "en": "Essence Bomb",
+        "pt_br": "Bomba de Essência",
+        "pt_br_desc": "<span class=\"highlight\">Sacrifica parte da sua vida</span> para lançar uma bomba que <span class=\"highlight\">causa dano</span> após um breve atraso.<br>O dano causado a si própria é espiritual e pode ser amortecido.",
+        "pt_br_quip": "Sacrifica parte da vida para lançar uma bomba nociva"
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_life_drain",
+        "en": "Life Drain",
+        "pt_br": "Drenagem de Vida",
+        "pt_br_desc": "Cria uma conexão que <span class=\"highlight\">drena a vida de um inimigo com o tempo</span> e <span class=\"highlight\">cura você</span>. O alvo precisa estar na sua linha de visão e dentro do alcance máximo para ser drenado. Você pode atirar e usar outras habilidades durante a drenagem, mas a sua velocidade de movimento é reduzida. <br><span class=\"highlight\">{g:citadel_binding:'AltCast'} concede vida a um herói aliado</span>.",
+        "pt_br_quip": "Rouba a vida de um inimigo com o tempo"
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_blood_shards",
+        "en": "Malice",
+        "pt_br": "Malícia",
+        "pt_br_desc": "<span class=\"highlight\">Sacrifica parte da sua vida</span> para lançar estilhaços de sangue que aplicam um acúmulo de Malícia. Cada acúmulo <span class=\"highlight\">desacelera</span> a vítima e <span class=\"highlight\">aumenta o dano</span> que você causa a ela. O efeito desacelerador enfraquece com o tempo.",
+        "pt_br_quip": "Acumula amplificação de dano contra um inimigo"
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_health_swap",
+        "en": "Soul Exchange",
+        "pt_br": "Permuta Anímica",
+        "pt_br_desc": "<span class=\"highlight\">Troca de vida</span> com um herói inimigo. Há uma porcentagem mínima de vida à qual a vítima pode ser reduzida, e um valor mínimo de vida a ser recebida com base na vida atual da vítima.",
+        "pt_br_quip": "Troca a sua vida atual com a de um herói inimigo"
+      }
+    ]
+  },
+  "lash": {
+    "name": "Lash",
+    "hero_key": "hero_lash",
+    "pt_br_hero_name": "Chico",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "citadel_ability_lash_down_strike",
+        "en": "Ground Strike",
+        "pt_br": "Ataque Terrestre",
+        "pt_br_desc": "Pisoteia o chão abaixo de você, <span class=\"highlight\">causando dano aos inimigos</span> na sua frente. Caso desfira o Ataque Terrestre enquanto no ar, você avança rapidamente para o chão. Causa menos dano a partir de 25 m.",
+        "pt_br_quip": "Esmaga o chão, causando dano contra inimigos"
+      },
+      {
+        "slot": "2",
+        "ability_key": "citadel_ability_lash",
+        "en": "Grapple",
+        "pt_br": "Arpéu",
+        "pt_br_desc": "<span class=\"highlight\">Lança-se pelo ar</span> em direção a um alvo. Usar o Arpéu também permite que <span class=\"highlight\">pule e avance no ar novamente</span>.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_lash_flog",
+        "en": "Flog",
+        "pt_br": "Açoite",
+        "pt_br_desc": "Chicoteia os inimigos na sua frente, {g:citadel_inline_attribute:'Healing'}-se proporcionalmente ao dano causado.",
+        "pt_br_quip": "Cura-se usando os alvos na sua frente"
+      },
+      {
+        "slot": "4",
+        "ability_key": "citadel_ability_lash_ultimate",
+        "en": "Death Slam",
+        "pt_br": "Pancada Mortal",
+        "pt_br_desc": "Concentra-se nos inimigos para acorrentá-los. Após a canalização, os inimigos acorrentados são <span class=\"highlight\">levantados no ar e atordoados</span>, finalizando com um esmagamento contra o chão. As vítimas esmagadas e os inimigos na zona de impacto sofrerão <span class=\"highlight\">dano e desaceleração</span>.<br>Pressione {g:citadel_binding:'Attack'} para lançar os inimigos acorrentados antecipadamente. Os inimigos que não estejam na linha de visão ou saiam do alcance durante a canalização não serão lançados.",
+        "pt_br_quip": "Levanta inimigos e esmaga-os contra o chão"
+      }
+    ]
+  },
+  "mcginnis": {
+    "name": "McGinnis",
+    "hero_key": "hero_forge",
+    "pt_br_hero_name": "McGinnis",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "citadel_ability_shieldedsentry",
+        "en": "Mini Turret",
+        "pt_br": "Minitorreta",
+        "pt_br_desc": "Implanta uma torreta de curta duração que atira nos inimigos, causando {g:citadel_inline_attribute:'SpiritDPS'}.<br><span class=\"diminish\">As torretas causam dano reduzido a soldados e objetivos.</span>",
+        "pt_br_quip": "Implanta uma torreta automatizada"
+      },
+      {
+        "slot": "2",
+        "ability_key": "citadel_ability_mobile_resupply",
+        "en": "Medicinal Specter",
+        "pt_br": "Espectro Curandeiro",
+        "pt_br_desc": "Invoca um espírito que concede <span class=\"highlight\">{g:citadel_inline_attribute:'Heal'}</span> aos aliados próximos.",
+        "pt_br_quip": "Lança um espírito curandeiro"
+      },
+      {
+        "slot": "3",
+        "ability_key": "citadel_ability_fissure_wall",
+        "en": "Spectral Wall",
+        "pt_br": "Parede Espectral",
+        "pt_br_desc": "Conjura uma parede que <span class=\"highlight\">desacelera</span> os inimigos atravessados. Materialize a parede para <span class=\"highlight\">dividir o terreno</span> ao meio e <span class=\"highlight\">causar dano</span> aos inimigos próximos. <br>Após conjurar, pressione{g:citadel_binding:'Attack'}ou{g:citadel_binding:'Ability3'}para materializar a parede antecipadamente.  <br><br><span class=\"diminish\">A parede pode ser destruída por golpes</span>",
+        "pt_br_quip": "Conjura uma parede para bloquear os seus inimigos"
+      },
+      {
+        "slot": "4",
+        "ability_key": "citadel_ability_rocket_barrage",
+        "en": "Heavy Barrage",
+        "pt_br": "Bombardeio Intenso",
+        "pt_br_desc": "Dispara uma rajada de foguetes contra uma área-alvo. <br><br><span class=\"diminish\">McGinnis sofre desaceleração durante a rajada, mas ainda pode usar ações que consomem vigor.</span>",
+        "pt_br_quip": "Bombardeia uma área com foguetes"
+      }
+    ]
+  },
+  "mina": {
+    "name": "Mina",
+    "hero_key": "hero_vampirebat",
+    "pt_br_hero_name": "Mina",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_vampirebat_steallife",
+        "en": "Rake",
+        "pt_br": "Sombrinha",
+        "pt_br_desc": "<span class=\"diminish\">Ativa:</span> golpeia com a sua sombrinha, causando {g:citadel_inline_attribute:'SpiritDamage'}, que aumenta conforme a vida faltante do alvo. Recebe {g:citadel_inline_attribute:'Heal'} por alvo morto.<br><br><span class=\"diminish\">Passiva:</span> segurar {g:citadel_binding:'ADS'} faz você flutuar brevemente.<br><span class=\"diminish\">A sombrinha executa unidades não heroicas com menos de 60 de vida.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_vampirebat_batblink",
+        "en": "Sanguine Retreat",
+        "pt_br": "Debandada Sanguínea",
+        "pt_br_desc": "Dispersa-se brevemente, tornando-se <span class=\"highlight\">inalvejável</span> e voando até um ponto-alvo. <br><br>Pode ser <span class=\"highlight\">reusada</span> durante um breve período.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_vampirebat_lovebites",
+        "en": "Love Bites",
+        "pt_br": "Beijo da Vampira",
+        "pt_br_desc": "As suas balas aplicam {g:citadel_inline_attribute:'SpiritDamage'} adicional. Causar dano com as suas habilidades aplica um efeito que, quando carregado, causa uma explosão de {g:citadel_inline_attribute:'BonusSpiritDamage'}. <br><br><span class=\"diminish\">O Beijo da Vampira tem recargas distintas por alvo.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_vampirebat_batswarm",
+        "en": "Nox Nostra",
+        "pt_br": "Nox Nostra",
+        "pt_br_desc": "<span class=\"diminish\">Ativa:</span> liberta uma nuvem de morcegos que perseguem inimigos, cada um causando {g:citadel_inline_attribute:'SpiritDamage'} e aplicando {g:citadel_inline_attribute:'Silence'}.<br><br><span class=\"diminish\">Passiva:</span> ativações completas de Beijo da Vampira contra heróis aumentam permanentemente a <span class=\"highlight\">quantidade de morcegos</span> libertos.",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "mirage": {
+    "name": "Mirage",
+    "hero_key": "hero_mirage",
+    "pt_br_hero_name": "Miragem",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "mirage_fire_beetles",
+        "en": "Fire Scarabs",
+        "pt_br": "Escaravelhos de Fogo",
+        "pt_br_desc": "Infesta um inimigo com escaravelhos de fogo, roubando vida dele e fazendo com que cause dano reduzido.",
+        "pt_br_quip": "Envia escaravelhos que roubam a vida de inimigos"
+      },
+      {
+        "slot": "2",
+        "ability_key": "mirage_tornado",
+        "en": "Dust Devil",
+        "pt_br": "Diabo de Poeira",
+        "pt_br_desc": "Transforma-se em um turbilhão que viaja para a frente, <span class=\"highlight\">causando dano</span>, <span class=\"highlight\">desacelerando o movimento</span> e <span class=\"highlight\">levitando</span> os inimigos atingidos. Após sair do tornado, você ganha <span class=\"highlight\">esquiva balística</span>.",
+        "pt_br_quip": "Transforma-se em um turbilhão que levita inimigos"
+      },
+      {
+        "slot": "3",
+        "ability_key": "mirage_sand_phantom",
+        "en": "Djinn's Mark",
+        "pt_br": "Marca do Djinn",
+        "pt_br_desc": "Ativa: <span class=\"highlight\">consome</span> todas as Marcas do Djinn para causar o dano atual.",
+        "pt_br_quip": "Aplica marcas de dano crescente"
+      },
+      {
+        "slot": "4",
+        "ability_key": "mirage_teleport",
+        "en": "Traveler",
+        "pt_br": "Viajante",
+        "pt_br_desc": "Alveja um ponto no minimapa. Após um breve atraso, <span class=\"highlight\\",
+        "pt_br_quip": "Teletransporta-se até um herói aliado ou inimigo"
+      }
+    ]
+  },
+  "mo-krill": {
+    "name": "Mo & Krill",
+    "hero_key": "hero_krill",
+    "pt_br_hero_name": "Mo e Krill",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_intimidate",
+        "en": "Scorn",
+        "pt_br": "Desprezo",
+        "pt_br_desc": "Causa <span class=\"highlight\">dano</span> aos inimigos próximos, <span class=\"highlight\">curando-se</span> proporcionalmente ao dano causado. A cura é mais eficaz contra heróis inimigos.",
+        "pt_br_quip": "Causa dano aos inimigos próximos para se curar"
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_burrow",
+        "en": "Burrow",
+        "pt_br": "Entocar",
+        "pt_br_desc": "Entoca-se sob o solo, <span class=\"highlight\">movendo-se mais rapidamente</span> e ganhando <span class=\"highlight\">armaduras espiritual e balística</span>. O dano sofrido de heróis inimigos reduz a velocidade adicional.<br><br>Ao emergir, os inimigos atingidos sofrem {g:citadel_inline_attribute:'SpiritDamage'}, {g:citadel_inline_attribute:'Slow'} e um {g:citadel_inline_attribute:'KnockUp'}.",
+        "pt_br_quip": "Viaja sob o solo, emergindo rodopiando para causar dano"
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_throw_sand",
+        "en": "Sand Blast",
+        "pt_br": "Punhado de Areia",
+        "pt_br_desc": "Lança uma areia que <span class=\"highlight\">desarma</span> e <span class=\"highlight\">causa dano</span> aos inimigos na sua frente.",
+        "pt_br_quip": "Desarma inimigos na sua frente"
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_ult_combo",
+        "en": "Combo",
+        "pt_br": "Sequência",
+        "pt_br_desc": "Prende o alvo no local, <span class=\"highlight\">atordoando e causando dano</span> durante a canalização. Caso o inimigo morra durante ou em três segundos após a Sequência de Socos, a sua vida máxima é aumentada permanentemente.",
+        "pt_br_quip": "Mantém o inimigo no local e desfere uma sequência de socos"
+      }
+    ]
+  },
+  "nurse-harrow": {
+    "name": "Nurse Harrow",
+    "hero_key": "hero_nurse",
+    "pt_br_hero_name": "Enfermeira Harrow",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_nurse_leech_therapy",
+        "en": "Leech Therapy",
+        "pt_br": "Hirudoterapia",
+        "pt_br_desc": "Lança um jarro de sanguessugas que grudam nos inimigos, causando {g:citadel_inline_attribute:'SpiritDPS'} e <span class=\"highlight\">consumindo a duração dos benefícios deles</span>.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_nurse_adrenaline_rush",
+        "en": "Wretched Vapors",
+        "pt_br": "Vapores Malditos",
+        "pt_br_desc": "Quebra um frasco para liberar um vapor etéreo sobre si ou um aliado, causando uma euforia e, em seguida, um colapso.<br><br><span class=\"diminish\">Euforia Espectral:</span> enquanto durar, aumenta a velocidade de todas as ações e temporariamente <span class=\"highlight\">anestesia todo o dano sofrido</span>, criando espectros ao redor do alvo.<br><br><span class=\"diminish\">Colapso Espectral:</span> quando os efeitos dos vapores passarem, todas as ações sofrem desaceleração, e quaisquer espectros restantes <span class=\"highlight\">causam o dano atrasado, mais um dano adicional</span>.<br><br><span class=\"small_diminish\">Curas recebidas priorizam a remoção de espectros primeiro, impedindo-os de causar dano.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_nurse_healing_needles",
+        "en": "Healing Needles",
+        "pt_br": "Agulhas Curativas",
+        "pt_br_desc": "Carrega a sua arma com um pente de seringas que <panel class=\"InlineAttributeIcon Heal\" replacechar=\"_\"><span class=\"InlineAttributeName Heal\">curam</span> aliados. <span class=\"highlight\">Causar dano</span> recupera cargas, e cada sanguessuga recolhida acelera lentamente a recuperação.<br><br>Recarregar consome uma carga.<br><br><span class=\"small_diminish\">Seringas não usadas são convertidas em carga parcial. Use a habilidade novamente para guardá-las.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_nurse_fear",
+        "en": "Lurking Terrors",
+        "pt_br": "Terrores à Espreita",
+        "pt_br_desc": "Abre a sua bolsa e revela os horrores no seu interior, causando {g:citadel_inline_attribute:'SpiritDPS'} aos inimigos à sua frente. Os inimigos que estiverem <span class=\"highlight\">olhando para você</span> ficam cada vez com mais medo e <span class=\"highlight\">não podem usar vigor nem habilidades de movimentação</span>. Quando um inimigo fica completamente aterrorizado, ele <span class=\"highlight\">foge de medo de você</span>.<br><br>Cada sanguessuga recolhida prolonga o <span class=\"highlight\">medo</span>.<br><span class=\"diminish\"><br>Os inimigos que estiverem de costas para você sofrem 50% do dano, a menos que estejam fugindo com medo.</span>",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "paige": {
+    "name": "Paige",
+    "hero_key": "hero_bookworm",
+    "pt_br_hero_name": "Gina",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_bookworm_dragonfire",
+        "en": "Bookwyrm",
+        "pt_br": "Leitura Voraz",
+        "pt_br_desc": "Conjura um dragão que aparece no local-alvo e voa para a frente, causando {g:citadel_inline_attribute:'SpiritDamage'} e deixando um rastro flamejante pelo caminho.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_bookworm_knightbarrier",
+        "en": "Plot Armor",
+        "pt_br": "Proteção Narrativa",
+        "pt_br_desc": "Concede uma {g:citadel_inline_attribute:'CombatBarrier'} a um aliado. Enquanto a barreira existir, ela concede {g:citadel_inline_attribute:'BonusWeaponDamage'}.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_bookworm_aoemagic",
+        "en": "Captivating Read",
+        "pt_br": "Leitura Cativante",
+        "pt_br_desc": "Alveja uma área com uma magia latente, aplicando {g:citadel_inline_attribute:'Slow'}.<br><br>A magia é detonada após um atraso, causando {g:citadel_inline_attribute:'SpiritDamage'} e aplicando {g:citadel_inline_attribute:'Immobilize'}.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_bookworm_knightcharge",
+        "en": "Rallying Charge",
+        "pt_br": "Marcha dos Cavaleiros",
+        "pt_br_desc": "Liberta uma onda de cavaleiros e corcéis espectrais que avançam <span class=\"highlight\">por toda a cidade</span>, {g:citadel_inline_attribute:'Healing'} os aliados e causando {g:citadel_inline_attribute:'SpiritDamage'} aos inimigos atingidos.<br>A potência da {g:citadel_inline_attribute:'Heal'} e do {g:citadel_inline_attribute:'SpiritDamage'} aumenta conforme a distância percorrida pelos cavaleiros.",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "paradox": {
+    "name": "Paradox",
+    "hero_key": "hero_chrono",
+    "pt_br_hero_name": "Paradoxa",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "citadel_ability_chrono_pulse_grenade",
+        "en": "Pulse Grenade",
+        "pt_br": "Granada Pulsante",
+        "pt_br_desc": "Lança uma granada que começa a pulsar ao cair. O raio aumenta a cada pulso, e aplica {g:citadel_inline_attribute:'SpiritDamage'}, <span class=\"highlight\">desaceleração temporal</span> e um malefício cumulativo que faz Paradox causar <span class=\"highlight\">{g:citadel_inline_attribute:'DamageAmp'}</span> contra a vítima.",
+        "pt_br_quip": "Lança uma granada pulsante, que causa dano e desaceleração temporal"
+      },
+      {
+        "slot": "2",
+        "ability_key": "citadel_ability_chrono_time_wall",
+        "en": "Time Wall",
+        "pt_br": "Parede Temporal",
+        "pt_br_desc": "Cria uma parede que <span class=\"highlight\">interrompe a passagem do tempo</span> para todos os <span class=\"highlight\">projéteis e balas de inimigos</span> que a tocarem e aumenta a <span class=\"highlight\">velocidade e dano</span> das balas de aliados.<br><br>Os inimigos que tocarem a parede sofrerão uma breve <span class=\"highlight\">desaceleração</span>.",
+        "pt_br_quip": "Cria uma parede que desacelera os projéteis que a atravessarem"
+      },
+      {
+        "slot": "3",
+        "ability_key": "citadel_ability_chrono_kinetic_carbine",
+        "en": "Kinetic Carbine",
+        "pt_br": "Carabina Cinética",
+        "pt_br_desc": "Carrega um disparo poderoso de energia temporal, causando {g:citadel_inline_attribute:'SpiritDamage'} e aplicando um <span class=\"highlight\">congelamento temporal</span> aos inimigos atingidos. O dano causado é aumentado pelo seu {g:citadel_inline_attribute:'WeaponDamage'}. Aumenta a velocidade de movimento durante o carregamento.  <br><br>Enquanto estiver no ar e carregando, aperte {g:citadel_binding:'ADS'} para desacelerar o seu movimento.",
+        "pt_br_quip": "Carrega a sua arma para causar muito dano e congelamento temporal"
+      },
+      {
+        "slot": "4",
+        "ability_key": "citadel_ability_chrono_swap",
+        "en": "Paradoxical Swap",
+        "pt_br": "Troca Paradoxal",
+        "pt_br_desc": "Dispara um projétil que <span class=\"highlight\">troca a sua posição com a do herói inimigo alvejado</span>.",
+        "pt_br_quip": "Troca de posição com um herói inimigo"
+      }
+    ]
+  },
+  "pocket": {
+    "name": "Pocket",
+    "hero_key": "hero_synth",
+    "pt_br_hero_name": "Mala",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "synth_barrage",
+        "en": "Barrage",
+        "pt_br": "Bombardeio",
+        "pt_br_desc": "Canaliza para iniciar o lançamento de projéteis que <span class=\"highlight\">causam {g:citadel_inline_attribute:'SpiritDamage'}</span> e <span class=\"highlight\">{g:citadel_inline_attribute:'Slow'}</span> na área de impacto. Cada projétil que atingir um herói concede a Pocket <span class=\"highlight\">{g:citadel_inline_attribute:'DamageAmp'} acumulável</span>.<br>Ao usá-la no ar, Pocket <span class=\"highlight\">flutuará</span>.<span class=\"diminish\"><br><br>Usar avanço aéreo ou Capa Voadora não cancelará o Bombardeio.</span>",
+        "pt_br_quip": "Paira no ar enquanto dispara múltiplos projéteis"
+      },
+      {
+        "slot": "2",
+        "ability_key": "synth_plasma_flux",
+        "en": "Flying Cloak",
+        "pt_br": "Capa Voadora",
+        "pt_br_desc": "Lança uma capa autoconsciente que <span class=\"highlight\">viaja para a frente</span> e <span class=\"highlight\">causa dano aos inimigos que atravessar</span>. Você pode pressionar <span class=\"highlight\">{g:citadel_binding:'Ability2'}</span> para <span class=\"highlight\">se teletransportar</span> até a capa.",
+        "pt_br_quip": "Lança uma capa nociva, para a qual você pode se teletransportar"
+      },
+      {
+        "slot": "3",
+        "ability_key": "synth_pulse",
+        "en": "Enchanter's Satchel",
+        "pt_br": "Maleta Encantada",
+        "pt_br_desc": "<span class=\"highlight\">Esconde-se</span> na sua maleta. Ao sair dela, <span class=\"highlight\">causa {g:citadel_inline_attribute:'SpiritDamage'}</span> aos inimigos próximos. Realize qualquer ação para sair antecipadamente.",
+        "pt_br_quip": "Esconde-se momentaneamente na sua maleta, e então causa dano"
+      },
+      {
+        "slot": "4",
+        "ability_key": "synth_affliction",
+        "en": "Affliction",
+        "pt_br": "Aflição",
+        "pt_br_desc": "Aplica {g:citadel_inline_attribute:'SpiritDPS'} aos inimigos próximos.<span class=\"diminish\"><br><br>O dano da Aflição não é letal nem ativa itens.</span>",
+        "pt_br_quip": "Aplica dano ao longo do tempo contra unidades inimigas"
+      }
+    ]
+  },
+  "rat-king": {
+    "name": "Rat King",
+    "hero_key": "hero_ratking",
+    "pt_br_hero_name": "Rato Rei",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_ratking_scrap_grenade",
+        "en": "Scrap Grenade",
+        "pt_br": "Granada de Sucata",
+        "pt_br_desc": "Lança uma granada de sucata que explode múltiplas vezes, causando {g:citadel_inline_attribute:'BulletDamage'} e aplicando {g:citadel_inline_attribute:'Slow'}.<br><br><span class=\"diminish\">É possível golpear a granada para jogá-la para longe.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_ratking_ratnibble",
+        "en": "Rat Swarm",
+        "pt_br": "Rataria",
+        "pt_br_desc": "Convoca um grupo de <span class=\"highlight\">ratos</span> que saltam nos inimigos, causando {g:citadel_inline_attribute:'SpiritDPS'} e reduzindo a {g:citadel_inline_attribute:'BulletResist'} a cada mordida. Quanto mais ratos em um inimigo, mais frequentes serão as mordidas.<br><br>Um inimigo pode ser atacado por mais de um rato, mas pode se livrar de um <span class=\"highlight\">rato</span> antecipadamente por <span class=\"highlight\">avanço</span>.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_ratking_ratarmor",
+        "en": "Royal Pestments",
+        "pt_br": "Pestimentas Reais",
+        "pt_br_desc": "Veste uma armadura de sucata, ganhando {g:citadel_inline_attribute:'CombatBarrier'} com base na sua {g:citadel_inline_attribute:'MaxHealth'}. Enquanto estiver com a armadura, tem uma chance de <span class=\"highlight\">defletir</span> balas de volta para o agressor.<br><br><span class=\"diminish\">A barreira não se beneficia de resistências.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_ratking_standard_bearer",
+        "en": "Rule, Ratannia!",
+        "pt_br": "Por Ratânia!",
+        "pt_br_desc": "Avança e invoca a bandeira de Ratânia, concedendo aos aliados maior {g:citadel_inline_attribute:'MoveSpeed'}, <span class=\"highlight\">imunidade a desacelerações</span> e <span class=\"highlight\">redução de dano sofrido</span> enquanto estiverem perto dela.",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "rem": {
+    "name": "Rem",
+    "hero_key": "hero_familiar",
+    "pt_br_hero_name": "Rem",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_familiar_ability02",
+        "en": "Pillow Toss",
+        "pt_br": "Guerra de Travesseiro",
+        "pt_br_desc": "Arremessa o seu fiel travesseiro, causando {g:citadel_inline_attribute:'SpiritDamage'} e um {g:citadel_inline_attribute:'KnockBack'} potente.<br><br>Atingir um inimigo reduz o tempo de recarga das suas outras habilidades.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_familiar_attach",
+        "en": "Tag Along",
+        "pt_br": "Ombro Amigo",
+        "pt_br_desc": "Salta para um aliado e tira uma soneca ao seu lado. Ambos você e o aliado recebem uma {g:citadel_inline_attribute:'Heal'} instantânea proporcional à vida faltante, seguida de uma breve {g:citadel_inline_attribute:'Regen'}.<br><br>Troque de aliado com {g:citadel_binding:'Ability2'} para aplicar a cura, uma vez por aliado.<br><br><span class=\"diminish\">A habilidade é interrompida caso seja atordoado por uma Suprema.<br>Você pode usar itens, mas alvejar a si passa a aplicar o efeito no aliado.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_familiar_helpinghands",
+        "en": "Lil Helpers",
+        "pt_br": "Ajudantezinhos",
+        "pt_br_desc": "Sinaliza um dos seus ajudantes para dar uma mãozinha. Eles podem quebrar caixas, colher almas de máquinas de Sacrifício e Sacrilégio ou ser enviados para dar suporte a aliados e soldados.<br><br><span class=\"diminish\">Ao seguir um herói:</span> concede uma breve {g:citadel_inline_attribute:'SpiritResist'}, e {g:citadel_inline_attribute:'MoveSpeed'} adicional decrescente.<br><br><span class=\"diminish\">Ao seguir um soldado:</span> concede <span class=\"highlight\">cura, dano, resistências e permite usar Ombro Amigo.</span> Quando não houver nenhum herói próximo, as almas de soldados mortos são divididas com a equipe.<br><br><span class=\"diminish\">Pode ser usada durante o Ombro Amigo. Os ajudantes cochilam por 15.1s após seguirem alguém.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_familiar_ability01",
+        "en": "Naptime",
+        "pt_br": "Hora da Soneca",
+        "pt_br_desc": "Lança o seu olhar para a frente, atravessando paredes e pisos. Os inimigos sob o olhar sofrem <span class=\"highlight\">desaceleração</span>, <span class=\"highlight\">redução da distância de avanço</span> e <span class=\"highlight\">não podem usar habilidades de movimentação</span>.<br><br>Ao término da canalização, <span class=\"highlight\">eles adormecem</span>. Após um período, eles acordam com uma forte dor de cabeça, que causa bastante {g:citadel_inline_attribute:'SpiritDamage'}.",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "seven": {
+    "name": "Seven",
+    "hero_key": "hero_gigawatt",
+    "pt_br_hero_name": "Sete",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "citadel_ability_lightning_ball",
+        "en": "Lightning Ball",
+        "pt_br": "Raio Globular",
+        "pt_br_desc": "Dispara uma esfera elétrica que viaja em linha reta. <span class=\"highlight\">Causa dano a todos os alvos no seu raio</span>. Desacelera enquanto estiver causando dano a um inimigo e para caso atinja uma superfície.",
+        "pt_br_quip": "Lança uma esfera elétrica que causa dano"
+      },
+      {
+        "slot": "2",
+        "ability_key": "citadel_ability_static_charge",
+        "en": "Static Charge",
+        "pt_br": "Carga Elétrica",
+        "pt_br_desc": "Aplica uma carga elétrica a um herói inimigo alvo. Após um breve atraso, ela <span class=\"highlight\">causa atordoamento e dano</span> aos inimigos próximos.",
+        "pt_br_quip": "Aplica, com atraso, um atordoamento em área a um herói inimigo"
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_power_surge",
+        "en": "Power Surge",
+        "pt_br": "Surto de Energia",
+        "pt_br_desc": "Adiciona um efeito eletrizante à sua arma, fazendo com que <span class=\"highlight\">as suas balas causem dano elétrico ao seu alvo</span>. O dano elétrico <span class=\"highlight\">salta para inimigos</span> próximos ao alvo até uma vez por rajada.",
+        "pt_br_quip": "Os seus tiros criam arcos elétricos"
+      },
+      {
+        "slot": "4",
+        "ability_key": "citadel_ability_storm_cloud",
+        "en": "Storm Cloud",
+        "pt_br": "Nuvem Tempestuosa",
+        "pt_br_desc": "Canaliza uma nuvem tempestuosa cada vez maior ao seu redor, <span class=\"highlight\">causando dano a todos os inimigos na sua linha de visão</span> que estejam dentro do raio.",
+        "pt_br_quip": "Frita todos os inimigos em uma grande área"
+      }
+    ]
+  },
+  "shiv": {
+    "name": "Shiv",
+    "hero_key": "hero_shiv",
+    "pt_br_hero_name": "Navalha",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "citadel_ability_shiv_dagger",
+        "en": "Serrated Knives",
+        "pt_br": "Facas Serradas",
+        "pt_br_desc": "Lança uma faca que <span class=\"highlight\">causa sangramento</span> a um inimigo. Cada nova instância adiciona um <span class=\"highlight\">acúmulo</span> e reinicia a duração do sangramento, aumentando-o cumulativamente.",
+        "pt_br_quip": "Aplica sangramento cumulativo contra o alvo"
+      },
+      {
+        "slot": "2",
+        "ability_key": "citadel_ability_shiv_dash",
+        "en": "Slice and Dice",
+        "pt_br": "Fatiar e Picar",
+        "pt_br_desc": "<span class=\"highlight\">Avança para a frente, causando dano aos inimigos no caminho</span>. Os inimigos atingidos têm a {g:citadel_inline_attribute:'SpiritResist'} reduzida. Malefício acumulável.",
+        "pt_br_quip": "Avança para a frente, causando dano aos inimigos no caminho"
+      },
+      {
+        "slot": "3",
+        "ability_key": "citadel_ability_shiv_defer_damage",
+        "en": "Bloodletting",
+        "pt_br": "Sangria",
+        "pt_br_desc": "Apenas uma porcentagem do dano sofrido é causada imediatamente, enquanto o restante é sofrido ao longo do tempo. Ative para <span class=\"highlight\">remover parte do dano adiado</span>.",
+        "pt_br_quip": "Adia parte do dano sofrido"
+      },
+      {
+        "slot": "4",
+        "ability_key": "citadel_ability_shiv_killing_blow",
+        "en": "Killing Blow",
+        "pt_br": "Golpe Letal",
+        "pt_br_desc": "",
+        "pt_br_quip": "Viaja até um herói inimigo com pouca vida, matando-o instantaneamente"
+      }
+    ]
+  },
+  "silver": {
+    "name": "Silver",
+    "hero_key": "hero_werewolf",
+    "pt_br_hero_name": "Prata",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_werewolf_unloadgun",
+        "en": "Slam Fire",
+        "pt_br": "Tiro Rápido",
+        "pt_br_desc": "Recarrega a sua arma instantaneamente. Você ganha {g:citadel_inline_attribute:'BonusFireRate'} e causa {g:citadel_inline_attribute:'WeaponDamage'} adicional proporcional à vida do alvo com os próximos disparos, mas perde precisão.<br><br>Causa dano bélico adicional contra soldados e unidades neutras.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_werewolf_kickflip",
+        "en": "Boot Kick",
+        "pt_br": "Sola da Bota",
+        "pt_br_desc": "",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_werewolf_netshot",
+        "en": "Entangling Bola",
+        "pt_br": "Boleadeira",
+        "pt_br_desc": "Lança uma boleadeira, causando {g:citadel_inline_attribute:'SpiritDamage'}, aplicando {g:citadel_inline_attribute:'Slow'} e impedindo o uso de habilidades de movimentação ou vigor.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_werewolf_transformation",
+        "en": "Lycan Curse",
+        "pt_br": "Maldição Lupina",
+        "pt_br_desc": "<span class=\"diminish\">Passiva:</span> causar dano gera sede de sangue, que é amplificada quando estiver com pouca vida. Ao chegar à sede máxima, a Maldição Lupina é ativada automaticamente.<br><br><span class=\"diminish\">Ativa:</span> transforma-se instantaneamente, recebendo um aumento de {g:citadel_inline_attribute:'MaxHealth'}, {g:citadel_inline_attribute:'FireRate'} cumulativa ao atacar heróis inimigos e <span class=\"highlight\">versões ferozes das suas habilidades e arma</span>.",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "sinclair": {
+    "name": "Sinclair",
+    "hero_key": "hero_magician",
+    "pt_br_hero_name": "Sinclair",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_magician_magicbolt",
+        "en": "Vexing Bolt",
+        "pt_br": "Raio Atormentador",
+        "pt_br_desc": "Dispara um raio mágico que causa <Panel class=\"AbilityPropertyIcon prop_tech_damage\"> <span class=\"highlight_spirit\">dano espiritual</span>, que <span class=\"highlight\">aumenta conforme a distância percorrida</span>. Caso tenha uma <span class=\"highlight\">assistente</span>, ela também lançará o Raio Atormentador, com dano reduzido. <br><br>Pressione <span class=\"highlight\">{g:citadel_binding:'Ability1'}</span> para <span class=\"highlight\">redirecionar</span> o raio para o que estiver sob a sua mira no momento.",
+        "pt_br_quip": "Lança um raio mágico teleguiado"
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_magician_cloneturret",
+        "en": "Spectral Assistant",
+        "pt_br": "Assistente Espectral",
+        "pt_br_desc": "Invoca uma <span class=\"highlight\">assistente</span> no ponto-alvo. Ela ataca sempre que você disparar a sua arma, causando <Panel class=\"AbilityPropertyIcon prop_tech_damage\"> <span class=\"highlight_spirit\">dano espiritual</span>. <br><br>Enquanto a <span class=\"highlight\">assistente</span> estiver em campo, pressione <span class=\"highlight\">{g:citadel_binding:'Ability2'}</span> para trocar de posição com ela. <br><br><span class=\"diminish\">Usar Assistente Espectral também recarrega a sua arma.</span>",
+        "pt_br_quip": "Invoca a sua fiel assistente"
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_magician_animalhexarea",
+        "en": "Rabbit Hex",
+        "pt_br": "Feitiço Lagomórfico",
+        "pt_br_desc": "Enfeitiça uma área-alvo, transformando todos os inimigos nela em <span class=\"highlight\">coelhos</span> brevemente.<br><br>Coelhos são pequenos e <Panel class=\"AbilityPropertyIcon prop_move_speed\"> <span class=\"highlight\">movem-se mais rápido</span>, mas sofrem <Panel class=\"AbilityPropertyIcon prop_damage\"> <span class=\"highlight\">dano</span> amplificado e <Panel class=\"AbilityPropertyIcon prop_cast\"> <span class=\"highlight\">não podem realizar a maioria das ações</span>.<br><span class=\"diminish\">O feitiço não interrompe habilidades.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_magician_copyult",
+        "en": "Audience Participation",
+        "pt_br": "Participação do Público",
+        "pt_br_desc": "<span class=\"highlight\">Copia a habilidade Suprema</span> de um herói inimigo por tempo limitado. Reativar a habilidade usará a <span class=\"highlight\">Suprema copiada</span>.<br><br><span class=\"diminish\">As cópias usam os pontos de aprimoramento desta habilidade.<br>Também copia o tempo de recarga.",
+        "pt_br_quip": "Copia a Suprema de um inimigo por tempo limitado"
+      }
+    ]
+  },
+  "solomon": {
+    "name": "Solomon",
+    "hero_key": "hero_chessmaster",
+    "pt_br_hero_name": "Salomão",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_chessmaster_throwbishop",
+        "en": "Setup Bishop",
+        "pt_br": "Preparar Bispo",
+        "pt_br_desc": "Cria um <span class=\"highlight\">bispo</span> que permanece no local indefinidamente. <br><br><span class=\"diminish\">Mover ({g:citadel_binding:'ADS'}):</span> move o bispo, aplicando uma {g:citadel_inline_attribute:'Slow'} desvanecente e causando {g:citadel_inline_attribute:'SpiritDamage'} aos inimigos que atravessar. Após um atraso, ativa casas nas diagonais que causam {g:citadel_inline_attribute:'SpiritDamage'} quando pisadas.<br><br><span class=\"diminish\">Reative para revocar todos os bispos, encerrando a habilidade.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_chessmaster_knightbuff",
+        "en": "Kingside Knight",
+        "pt_br": "Cavalo do Rei",
+        "pt_br_desc": "Promove um aliado a <span class=\"highlight\">cavalo</span>, concedendo <span class=\"highlight\">vigor adicional</span> e uma {g:citadel_inline_attribute:'CombatBarrier'} temporariamente.<br><br>Ao usar em si mesmo, você é promovido a <span class=\"highlight\">rei</span>, dobrando a vida da {g:citadel_inline_attribute:'CombatBarrier'}, mas sem vigor adicional. <br><br><span class=\"diminish\">Mover ({g:citadel_binding:'ADS'}):</span> Move a peça, tornando-a <span class=\"highlight\">invulnerável</span> até voltar a tocar no chão. Se usar em si mesmo, reuse a habilidade para se mover.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_chessmaster_forkpiece",
+        "en": "Rook Battery",
+        "pt_br": "Torres Dobradas",
+        "pt_br_desc": "Libera um par de <span class=\"highlight\">torres</span> que avançam para frente, causando {g:citadel_inline_attribute:'SpiritDamage'} e aplicando {g:citadel_inline_attribute:'Immobilize'}. Se as torres atingirem uma parede, elas rebatem e voltam na direção oposta. <br><br><span class=\"diminish\">Reativar:</span> divide as torres perpendicularmente.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_chessmaster_queen",
+        "en": "Develop Queen",
+        "pt_br": "Desenvolver Rainha",
+        "pt_br_desc": "",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "the-doorman": {
+    "name": "The Doorman",
+    "hero_key": "hero_doorman",
+    "pt_br_hero_name": "Porteiro",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_doorman_bomb",
+        "en": "Call Bell",
+        "pt_br": "Sineta",
+        "pt_br_desc": "Lança uma sineta que causa {g:citadel_inline_attribute:'SpiritDamage'} no impacto e explode após um breve atraso, causando {g:citadel_inline_attribute:'SpiritDamage'} adicional, redução da precisão balística e {g:citadel_inline_attribute:'Slow'} de movimento a todos os inimigos afetados.<br><br><span class=\"diminish\">Atire na sineta para explodi-la mais cedo.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_doorman_doorway",
+        "en": "Doorway",
+        "pt_br": "Portal",
+        "pt_br_desc": "Posiciona duas portas interligadas no mundo. Os jogadores e a maioria dos projéteis que passarem por uma porta sairão pela outra. As portas serão fechadas ao término da duração.<br><br><span class=\"diminish\">Há uma distância máxima entre a posição das duas portas.</span>",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_doorman_luggage_cart",
+        "en": "Luggage Cart",
+        "pt_br": "Carrinho de Bagagem",
+        "pt_br_desc": "Invoca um carrinho de bagagem que causa {g:citadel_inline_attribute:'SpiritDamage'} e {g:citadel_inline_attribute:'Pulls'} heróis inimigos pelo seu trajeto.<br><br>O uso alternativo com {g:citadel_binding:'AltCast'} alveja heróis aliados em vez de inimigos.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_doorman_hotel",
+        "en": "Hotel Guest",
+        "pt_br": "Hóspede do Hotel",
+        "pt_br_desc": "Envia o corpo físico do alvo para se hospedar no Hotel Baronesa. O hóspede precisa chegar imediatamente ao elevador de saída, para então voltar à sua posição original. <br><br>A estadia no Hotel Baronesa é paga com {g:citadel_inline_attribute:'SpiritDamage'}. Caso não saia a tempo, custa {g:citadel_inline_attribute:'SpiritDamage'} adicional.",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "venator": {
+    "name": "Venator",
+    "hero_key": "hero_priest",
+    "pt_br_hero_name": "Venador",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_priest_flashbang",
+        "en": "Consecrating Grenade",
+        "pt_br": "Granada da Consagração",
+        "pt_br_desc": "Lança uma granada que rebate antes de explodir, causando {g:citadel_inline_attribute:'WeaponDamage'} e queimando inimigos atingidos. <br><br>Inimigos em chamas sofrem e causam <span class=\"highlight\">{g:citadel_inline_attribute:'PureDamage'}</span> a outros inimigos ao seu redor e têm <span class=\"highlight\">redução de cura</span>.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_priest_knockback",
+        "en": "Gutshot",
+        "pt_br": "Tiro de Escopeta",
+        "pt_br_desc": "Realiza um disparo explosivo com a sua escopeta, causando {g:citadel_inline_attribute:'WeaponDamage'} e empurrando os inimigos para trás. Inimigos próximos de uma parede sofrem {g:citadel_inline_attribute:'Stun'} e {g:citadel_inline_attribute:'BonusWeaponDamage'}.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_priest_beartrap",
+        "en": "Hex-Lined Snap Trap",
+        "pt_br": "Armadilha Santa",
+        "pt_br_desc": "Chuta uma armadilha que se arma após um breve atraso. <br><br>A armadilha é acionada quando um inimigo tocá-la, causando {g:citadel_inline_attribute:'SpiritDamage'}, aplicando {g:citadel_inline_attribute:'Immobilize'} e <span class=\"highlight\">revelando-o</span> brevemente.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_priest_weaponswap",
+        "en": "Ira Domini",
+        "pt_br": "Ira Domini",
+        "pt_br_desc": "Carrega a sua besta com <span class=\"highlight\">três estacas</span>, causando {g:citadel_inline_attribute:'WeaponDamage'} significativamente maior.<br><br>A última estaca é <span class=\"highlight\">abençoada</span>, causando {g:citadel_inline_attribute:'PureDamage'} adicional e <span class=\"highlight\">executando</span> inimigos com pouca vida.",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "victor": {
+    "name": "Victor",
+    "hero_key": "hero_frank",
+    "pt_br_hero_name": "Victor",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_frank_shocktarget2",
+        "en": "Pain Battery",
+        "pt_br": "Pilhado",
+        "pt_br_desc": "<span class=\"highlight\">Sofrer qualquer dano</span> deixa você cada vez mais Pilhado. <br><br>Após chegar ao seu limite, ative a habilidade para liberar vários raios, causando {g:citadel_inline_attribute:'SpiritDamage'} por alvo distinto atingido.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_frank_selfzap",
+        "en": "Jumpstart",
+        "pt_br": "Energizar",
+        "pt_br_desc": "Causa {g:citadel_inline_attribute:'SpiritDamage'} a si mesmo. Então, ganha {g:citadel_inline_attribute:'Regen'} e {g:citadel_inline_attribute:'MoveSpeed'} adicionais, que desvanecem com o tempo.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_frank_painaura",
+        "en": "Aura of Suffering",
+        "pt_br": "Aura do Sofrimento",
+        "pt_br_desc": "Liberta a dor, causando {g:citadel_inline_attribute:'SpiritDPS'} a inimigos e a si mesmo. <br><br> O dano <span class=\"highlight\">continua aumentando</span> conforme a canalização da habilidade, até um valor máximo.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_frank_revive",
+        "en": "Shocking Reanimation",
+        "pt_br": "Reanimação Chocante",
+        "pt_br_desc": "Emana uma onda de dor após sofrer dano letal, aplicando uma {g:citadel_inline_attribute:'Slow'} decrescente. <br><br>Após uma breve canalização, você é reanimado, causando {g:citadel_inline_attribute:'SpiritDamage'} e aplicando {g:citadel_inline_attribute:'Stun'} aos inimigos próximos.",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "vindicta": {
+    "name": "Vindicta",
+    "hero_key": "hero_hornet",
+    "pt_br_hero_name": "Vindicta",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "citadel_ability_hornet_chain",
+        "en": "Stake",
+        "pt_br": "Estaca",
+        "pt_br_desc": "Lança uma estaca que <span class=\"highlight\">amarra os inimigos</span> no local de aterrissagem. Inimigos só podem se movimentar dentro do alcance das amarras.",
+        "pt_br_quip": "Amarra os seus inimigos ao chão"
+      },
+      {
+        "slot": "2",
+        "ability_key": "citadel_ability_hornet_leap",
+        "en": "Flight",
+        "pt_br": "Voo",
+        "pt_br_desc": "Dá um salto para <span class=\"highlight\">voar</span>. Durante o voo, a sua arma causa <span class=\"highlight\">dano espiritual adicional</span> e os seus itens têm <span class=\"highlight\">alcance</span> adicional.",
+        "pt_br_quip": "Alça voo e fortalece a sua arma"
+      },
+      {
+        "slot": "3",
+        "ability_key": "citadel_ability_hornet_sting",
+        "en": "Crow Familiar",
+        "pt_br": "Familiar Corvino",
+        "pt_br_desc": "O seu familiar corvino causa <span class=\"highlight\">dano de impacto</span>, reduz a resistência balística e aplica um <span class=\"highlight\">sangramento</span> que causa dano proporcional à <span class=\"highlight\">vida atual do alvo</span>.",
+        "pt_br_quip": "Faz um alvo sangrar com o tempo"
+      },
+      {
+        "slot": "4",
+        "ability_key": "citadel_ability_hornet_snipe",
+        "en": "Assassinate",
+        "pt_br": "Assassinar",
+        "pt_br_desc": "Use a luneta do seu rifle para realizar um poderoso disparo a longa distância. Causa dano parcial até ser carregado por 1s após abrir a luneta. Causa <span class=\"highlight\">dano adicional</span> a inimigos com <span class=\"highlight\">menos de 50% de vida</span> restante. Finalizar jogadores inimigos com Assassinar <span class=\"highlight\">concede dano bélico adicional</span>.",
+        "pt_br_quip": "Atira a distância, causando muito dano a alvos feridos"
+      }
+    ]
+  },
+  "violet": {
+    "name": "Violet",
+    "hero_key": "hero_artist",
+    "pt_br_hero_name": "Violeta",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_artist_homingbrush",
+        "en": "Living Ink",
+        "pt_br": "Tinta Viva",
+        "pt_br_desc": "",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_artist_rollingprojectile",
+        "en": "Flow State",
+        "pt_br": "Estado de Fluxo",
+        "pt_br_desc": "Arrasta um pincel para a frente, deixando um rastro que concede <span class=\"highlight\">distância adicional ao deslizar</span> para aliados e uma {g:citadel_inline_attribute:'Slow'} desvanecente e {g:citadel_inline_attribute:'SpiritDamage'} para inimigos atravessados, aumentando com a distância percorrida. <br><br>Reative a habilidade para bater com o pincel, encerrando a habilidade antecipadamente, mas causando {g:citadel_inline_attribute:'SpiritDamage'} em uma área maior.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_artist_tether",
+        "en": "Still Life",
+        "pt_br": "Natureza Morta",
+        "pt_br_desc": "Escolha um herói como seu <span class=\"highlight\">modelo</span>, causando {g:citadel_inline_attribute:'SpiritDPS'} enquanto olhar para ele. <br><br>Caso o esboço seja concluído, causa {g:citadel_inline_attribute:'SpiritDamage'} adicional e {g:citadel_inline_attribute:'Stun'}, largando o <span class=\"highlight\">esboço</span> para você coletar.<br><br> Cada <span class=\"highlight\">esboço</span> coletado concede atributos permanentes com base no herói.",
+        "pt_br_quip": ""
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_artist_bamboogrove",
+        "en": "Abstract Landscape",
+        "pt_br": "Paisagem Abstrata",
+        "pt_br_desc": "Cria uma tela circular de tinta que bloqueia a visão e concede {g:citadel_inline_attribute:'Spirit'} a aliados.<br><br>Inimigos dentro são revelados, e sair os faz sofrer {g:citadel_inline_attribute:'SpiritDamage'}, {g:citadel_inline_attribute:'Silence'} e {g:citadel_inline_attribute:'Slow'}, destruindo a tinta no processo.",
+        "pt_br_quip": ""
+      }
+    ]
+  },
+  "viscous": {
+    "name": "Viscous",
+    "hero_key": "hero_viscous",
+    "pt_br_hero_name": "Viscoso",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "viscous_goo_grenade",
+        "en": "Splatter",
+        "pt_br": "Poça Grudenta",
+        "pt_br_desc": "Lança uma bola gosmenta que <span class=\"highlight\">causa dano</span> e deixa poças de gosma para trás, aplicando <span class=\"highlight\">desaceleração de movimento</span> aos inimigos na área.",
+        "pt_br_quip": "Causa dano a inimigos e suja a área"
+      },
+      {
+        "slot": "2",
+        "ability_key": "viscous_restorative_goo",
+        "en": "The Cube",
+        "pt_br": "O Cubo",
+        "pt_br_desc": "Envolve o alvo em um cubo de gosma regenerativa que <span class=\"highlight\">protege contra dano e aumenta a regeneração de vida</span>. O alvo <span class=\"highlight\">não pode realizar novas ações</span> enquanto estiver dentro do cubo. Pode ser usado em si mesmo. Pressione <span class=\"highlight\">{g:citadel_binding:'Mantle'}</span> para sair mais cedo.",
+        "pt_br_quip": "O Cubo é um lugar seguro"
+      },
+      {
+        "slot": "3",
+        "ability_key": "viscous_telepunch",
+        "en": "Puddle Punch",
+        "pt_br": "Soco Pegajoso",
+        "pt_br_desc": "Materializa um punho para desferir um soco contra todos dentro da área, aplicando um {g:citadel_inline_attribute:'KnockUp'}. <br><br>Os inimigos atingidos sofrerão {g:citadel_inline_attribute:'MeleeDamage'} e {g:citadel_inline_attribute:'Slow'}. Os inimigos podem <span class=\"highlight\">aparar</span> este ataque.<br><br><span class=\"diminish\">Você e os seus aliados têm maior controle aéreo.</span>",
+        "pt_br_quip": "Soca os inimigos com um punho gigante"
+      },
+      {
+        "slot": "4",
+        "ability_key": "viscous_goo_bowling_ball",
+        "en": "Goo Ball",
+        "pt_br": "Bola de Gosma",
+        "pt_br_desc": "Transforma-se em uma grande bola de gosma que <span class=\"highlight\">causa dano</span> e <span class=\"highlight\">atordoamento</span> contra inimigos atingidos. A bola concede grandes aumentos de resistência <span class=\"highlight\">balística</span> e <span class=\"highlight\">espiritual</span>, rebate em paredes e pode realizar <span class=\"highlight\">pulos duplos</span>.",
+        "pt_br_quip": "Rola pelo ambiente, causando o caos"
+      }
+    ]
+  },
+  "vyper": {
+    "name": "Vyper",
+    "hero_key": "hero_viper",
+    "pt_br_hero_name": "Víbora",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_viper_debuffdagger",
+        "en": "Screwjab Dagger",
+        "pt_br": "Adaga Serrada",
+        "pt_br_desc": "Arremessa uma adaga, causando {g:citadel_inline_attribute:'SpiritDamage'} e {g:citadel_inline_attribute:'Slow'}. <br><br>Cada adaga subsequente que atingir o mesmo alvo acumula o {g:citadel_inline_attribute:'SpiritDamage'} e o {g:citadel_inline_attribute:'Slow'}.",
+        "pt_br_quip": "Lança uma adaga desaceleradora"
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_viper_venom",
+        "en": "Lethal Venom",
+        "pt_br": "Veneno Letal",
+        "pt_br_desc": "Injeta um alvo com veneno letal. Após um atraso, o veneno entra em ação, causando <span class=\"highlight_spirit\">dano espiritual</span>. O dano aumenta proporcionalmente à vida faltante do alvo.<br><br><span class=\"diminish\">O veneno letal ignora o bloqueio de dano de Petrificar.</span>",
+        "pt_br_quip": "Injeta os inimigos com um veneno letal"
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_viper_snakedash",
+        "en": "Slither",
+        "pt_br": "Escorregadia",
+        "pt_br_desc": "Você desliza uma distância maior, pode subir desníveis deslizando e vira mais rápido enquanto desliza.</span>",
+        "pt_br_quip": "Aumenta a agilidade ao deslizar"
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_viper_petrifybola",
+        "en": "Petrifying Bola",
+        "pt_br": "Bola Petrificante",
+        "pt_br_desc": "Lança uma bola explosiva. Ao explodir, ela <Panel class=\"AbilityPropertyIcon prop_move_speed\"> <span class=\"highlight\">desacelera</span> e causa <Panel class=\"AbilityPropertyIcon prop_tech_damage\"> <span class=\"highlight_spirit\">dano espiritual</span> a todos os inimigos na área. <br><br>Acertos diretos causam <Panel class=\"AbilityPropertyIcon prop_tech_damage\"> <span class=\"highlight_spirit\">dano espiritual</span> adicional e <span class=\"highlight\">petrificam</span> os alvos. As unidades <span class=\"highlight\">petrificadas</span> bloqueiam todo o dano sofrido, mas não podem agir.",
+        "pt_br_quip": "Lança uma bola petrificante"
+      }
+    ]
+  },
+  "warden": {
+    "name": "Warden",
+    "hero_key": "hero_warden",
+    "pt_br_hero_name": "Guarda",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "ability_warden_crowd_control",
+        "en": "Alchemical Flask",
+        "pt_br": "Frasco Alquímico",
+        "pt_br_desc": "Lança um frasco que <span class=\"highlight\">causa dano</span> e reduz o <span class=\"highlight\">dano bélico</span> e a <span class=\"highlight\">velocidade de movimento</span> dos inimigos atingidos.",
+        "pt_br_quip": "Causa dano e malefícios aos inimigos próximos"
+      },
+      {
+        "slot": "2",
+        "ability_key": "ability_warden_high_alert",
+        "en": "Willpower",
+        "pt_br": "Força de Vontade",
+        "pt_br_desc": "Ganhe uma <span class=\"highlight\">barreira</span> e <span class=\"highlight\">velocidade de movimento adicional</span>.",
+        "pt_br_quip": "Ganha uma barreira e velocidade de movimento"
+      },
+      {
+        "slot": "3",
+        "ability_key": "ability_warden_lock_down",
+        "en": "Binding Word",
+        "pt_br": "Palavra Amarrada",
+        "pt_br_desc": "Amaldiçoa um herói inimigo. Caso ele não fuja da sua posição inicial no <span class=\"highlight\">tempo para fugir</span>, ele sofrerá <span class=\"highlight\">dano</span> e <span class=\"highlight\">imobilização</span>.",
+        "pt_br_quip": "Amaldiçoa o seu alvo, imobilizando-o se ele não fugir"
+      },
+      {
+        "slot": "4",
+        "ability_key": "ability_warden_riot_protocol",
+        "en": "Last Stand",
+        "pt_br": "Agora ou Nunca",
+        "pt_br_desc": "Após uma carga de 2s, <span class=\"highlight\">libera pulsos que causam dano aos inimigos e converte parte em cura para você</span>.<br>Enquanto canaliza Agora ou Nunca, as suas <span class=\"highlight\">resistências balística e espiritual</span> são aumentadas significativamente.<br><br><span class=\"small_diminish\">Imune a amedrontamentos enquanto Agora ou Nunca estiver ativo.</span>",
+        "pt_br_quip": "Emite pulsos que roubam a vida dos inimigos"
+      }
+    ]
+  },
+  "wraith": {
+    "name": "Wraith",
+    "hero_key": "hero_wraith",
+    "pt_br_hero_name": "Espectra",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "citadel_ability_card_toss",
+        "en": "Card Trick",
+        "pt_br": "Truque de Cartas",
+        "pt_br_desc": "Cause dano bélico para invocar cartas. Cada carta pode ser lançada, causando dano e aplicando um efeito diferente dependendo do naipe. Cartas lançadas voam na direção do inimigo ou do ponto sob a sua mira.<br><br><span class=\"diminish\">O uso alternativo lança a primeira carta.</span>",
+        "pt_br_quip": "Lança cartas teleguiadas"
+      },
+      {
+        "slot": "2",
+        "ability_key": "citadel_ability_projectmind",
+        "en": "Project Mind",
+        "pt_br": "Projeção Mental",
+        "pt_br_desc": "<span class=\"highlight\">Teletransporta-se</span> para o ponto-alvo.",
+        "pt_br_quip": "Teletransporta-se para o ponto-alvo"
+      },
+      {
+        "slot": "3",
+        "ability_key": "citadel_ability_wraith_rapidfire",
+        "en": "Full Auto",
+        "pt_br": "Disparos Frenéticos",
+        "pt_br_desc": "Aumenta temporariamente a sua <span class=\"highlight\">taxa de disparo</span> e causa {g:citadel_inline_attribute:'SpiritDamage'} adicional.",
+        "pt_br_quip": "Aumenta a sua taxa de disparo"
+      },
+      {
+        "slot": "4",
+        "ability_key": "citadel_ability_psychic_lift",
+        "en": "Telekinesis",
+        "pt_br": "Telecinese",
+        "pt_br_desc": "Levita um herói inimigo no ar e então o arremessa <span class=\"highlight\">em direção ao ponto-alvo</span>.",
+        "pt_br_quip": "Levita um inimigo, causando interrupção e silenciamento"
+      }
+    ]
+  },
+  "yamato": {
+    "name": "Yamato",
+    "hero_key": "hero_yamato",
+    "pt_br_hero_name": "Yamato",
+    "abilities": [
+      {
+        "slot": "1",
+        "ability_key": "citadel_ability_power_slash",
+        "en": "Power Slash",
+        "pt_br": "Corte Poderoso",
+        "pt_br_desc": "Canalize para aumentar o dano por 1.4s, e então desfira um <span class=\"highlight\">golpe de espada carregado</span>.<br>Pressione{g:citadel_binding:'Ability1'}ou{g:citadel_binding:'Attack'}para atacar antecipadamente, causando dano parcial.",
+        "pt_br_quip": "Carrega um ataque, causando muito dano quando completamente carregado"
+      },
+      {
+        "slot": "2",
+        "ability_key": "citadel_ability_flying_strike",
+        "en": "Flying Slash",
+        "pt_br": "Voo Cortante",
+        "pt_br_desc": "Lança um arpéu para <span class=\"highlight\">se jogar em um inimigo</span>, causando {g:citadel_inline_attribute:'MeleeDamage'} e <span class=\"highlight\">desaceleração ao alvo</span> ao chegar.",
+        "pt_br_quip": "Voa em direção a um alvo inimigo"
+      },
+      {
+        "slot": "3",
+        "ability_key": "citadel_ability_healing_slash",
+        "en": "Crimson Slash",
+        "pt_br": "Corte Carmesim",
+        "pt_br_desc": "Corta os inimigos na sua frente, <span class=\"highlight\">causando dano e desacelerando a taxa de disparo</span>. Caso qualquer herói inimigo seja atingido, você <span class=\"highlight\">se cura</span>.",
+        "pt_br_quip": "Causa dano aos inimigos próximos para se curar"
+      },
+      {
+        "slot": "4",
+        "ability_key": "citadel_ability_infinity_slash",
+        "en": "Shadow Transformation",
+        "pt_br": "Transformação Sombria",
+        "pt_br_desc": "Infunde-se com a alma sombria de Yamato. Após uma transformação <span class=\"highlight\">invencível</span>, as suas <span class=\"highlight\">habilidades são restauradas e ficam 60% mais rápidas</span>, e você ganha <span class=\"highlight\">imunidade a malefícios</span> e grandes <span class=\"highlight\">resistências balística e espiritual</span>.<br> Ao matar um herói, você se <span class=\"highlight\">cura</span> e a <span class=\"highlight\">duração</span> é prolongada.",
+        "pt_br_quip": "Torna-se invencível e mais poderosa"
+      }
+    ]
+  }
+}

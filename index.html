@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Códice da Maçã Maldita × Daggerheart — 44 Personagens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Cinzel:wght@600;700;800&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/theme.css">
+</head>
+<body>
+  <div class="codex-backdrop" aria-hidden="true"></div>
+  <div class="codex-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="index.html">
+          <div class="brand-sigil">DH</div>
+          <div class="brand-text">
+            <span class="brand-title">Códice da Maçã Maldita</span>
+            <span class="brand-sub">Deadlock × Daggerheart — Fantasia Medieval</span>
+          </div>
+        </a>
+        <div class="topbar-actions">
+          <button type="button" id="exportAllNotesBtn" class="btn btn-soul">Exportar Notas (.md)</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero-banner">
+        <div>
+          <p class="hero-eyebrow">Grimório do Mestre • Campanha Medieval Ocultista</p>
+          <h1>44 Figuras de Deadlock Adaptadas para Daggerheart</h1>
+          <p class="hero-lead">
+            Cada verbete traz a história original, a adaptação completa para um mundo de fantasia medieval,
+            teia de ligações clicáveis, observações de cena fora de combate e uma ficha oficial de Ameaça
+            de Daggerheart pronta para usar na mesa.
+          </p>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-pill">
+            <strong>44</strong>
+            <span>Personagens</span>
+          </div>
+          <div class="stat-pill">
+            <strong>6</strong>
+            <span>Facções</span>
+          </div>
+          <div class="stat-pill">
+            <strong>1–4</strong>
+            <span>Tiers SRD</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="filter-panel" aria-label="Filtros de personagens">
+        <div class="filter-row">
+          <div class="filter-field">
+            <label for="filterSearch">Buscar nome, título, lore ou poder</label>
+            <input id="filterSearch" class="filter-input" type="search" placeholder="Ex.: vampiro, pacto, Abrams, relâmpago...">
+          </div>
+          <div class="filter-field">
+            <label for="filterTier">Tier (Nível)</label>
+            <select id="filterTier" class="filter-select">
+              <option value="all">Todos os Tiers</option>
+              <option value="1">Tier 1 (Nível 1)</option>
+              <option value="2">Tier 2 (Níveis 2–4)</option>
+              <option value="3">Tier 3 (Níveis 5–7)</option>
+              <option value="4">Tier 4 (Níveis 8–10)</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="filterType">Tipo Daggerheart</label>
+            <select id="filterType" class="filter-select">
+              <option value="all">Todos os Tipos</option>
+              <option value="Brutamontes (Bruiser)">Brutamontes (Bruiser)</option>
+<option value="Furtivo (Skulk)">Furtivo (Skulk)</option>
+<option value="Líder (Leader)">Líder (Leader)</option>
+<option value="Padrão (Standard)">Padrão (Standard)</option>
+<option value="Social">Social</option>
+<option value="Solo">Solo</option>
+<option value="Suporte (Support)">Suporte (Support)</option>
+<option value="À Distância (Ranged)">À Distância (Ranged)</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="filterRole">Papel na Mesa</label>
+            <select id="filterRole" class="filter-select">
+              <option value="all">Todos os Papéis</option>
+              <option value="Boss">Boss</option>
+<option value="Inimigo">Inimigo</option>
+<option value="Aliado">Aliado</option>
+<option value="NPC Social">NPC Social</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="filterFaction">Facção Medieval</label>
+            <select id="filterFaction" class="filter-select">
+              <option value="all">Todas as Facções</option>
+              <option value="Corte Carmesim">Corte Carmesim</option>
+<option value="Círculo Arcano &amp; Feérico">Círculo Arcano &amp; Feérico</option>
+<option value="Errantes &amp; Ruas da Cidade">Errantes &amp; Ruas da Cidade</option>
+<option value="Guilda dos Artífices">Guilda dos Artífices</option>
+<option value="Ordem do Selo de Cinza">Ordem do Selo de Cinza</option>
+<option value="Sindicato da Sombra">Sindicato da Sombra</option>
+            </select>
+          </div>
+          <button type="button" id="filterReset" class="btn btn-ghost">Limpar</button>
+        </div>
+        <div class="filter-meta">
+          <div class="filter-count">Exibindo <strong id="filterCount">44</strong> de 44 personagens</div>
+          <div>Dica: dentro de cada ficha você pode marcar PV/Estresse, imprimir só o bloco de Daggerheart e salvar notas no navegador.</div>
+        </div>
+      </section>
+
+      <section id="heroesGrid" class="heroes-grid" aria-label="Grade de personagens">
+        <a class="hero-card" href="personagens/abrams.html"
+   data-slug="abrams"
+   data-tier="2"
+   data-type="Brutamontes (Bruiser)"
+   data-role="Aliado"
+   data-faction="Ordem do Selo de Cinza"
+   data-search="Abrams O Inquisidor do Tomo Rubro Ordem do Selo de Cinza Aliado Brutamontes (Bruiser) tier 2 Vanguarda Investigador Resiliente Um meio-demônio de pele azulada e casaco de couro gasto, ex-inquisidor da Guarda Cívica que hoje atua como investigador independente nas vielas alagadas da Cidade Baixa. Ao aceitar um contrato de uma viúva desesperada, acabou acorrentado espiritualmente ao Tomo Rubro — um grimório vivo que sussurra segredos proibidos.
+
+Em vez de ceder à corrupção do livro, Abrams o usa como escudo e aríete enquanto procura um altar capaz de desfazer seu selo. Conhece metade dos taberneiros, contrabandistas e clérigos do reino pelo primeiro nome. Dreno de Vida Investida Escapular Resiliência Infernal Impacto Sísmico">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/abrams.png" alt="Retrato de Abrams" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Abrams</h2>
+      <p class="hero-card-title">O Inquisidor do Tomo Rubro</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Brutamontes (Bruiser)</span>
+    <span>PV 8 • Dif 14</span>
+  </div>
+</a><a class="hero-card" href="personagens/apollo.html"
+   data-slug="apollo"
+   data-tier="1"
+   data-type="Padrão (Standard)"
+   data-role="NPC Social"
+   data-faction="Errantes &amp; Ruas da Cidade"
+   data-search="Apollo O Príncipe Duelista de Íxia do Norte Errantes &amp; Ruas da Cidade NPC Social Padrão (Standard) tier 1 Duelista Nobreza Precisão Herdeiro exilado do Principado Flamejante de Íxia do Norte, enviado disfarçado para a Real Academia de Altos Estudos após tentativas de assassinato na corte de seu pai, o Grão-Duque Mikhail. Carrega uma rapieira rúnica e um manto com brasão oculto.
+
+Apesar da linhagem infernal-nobre, Apollo busca aliados verdadeiros longe da intriga palaciana, frequentando tavernas de espadachins e mantendo amizade estranha com acadêmicos necromantes e estalajadeiros imortais. Emblema do Desengajamento Riposte Investida Impecável Itani Lo Sahn">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/apollo.png" alt="Retrato de Apollo" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 1</span>
+      <span class="chip chip-role-social">NPC Social</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Apollo</h2>
+      <p class="hero-card-title">O Príncipe Duelista de Íxia do Norte</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Padrão (Standard)</span>
+    <span>PV 6 • Dif 12</span>
+  </div>
+</a><a class="hero-card" href="personagens/baba.html"
+   data-slug="baba"
+   data-tier="2"
+   data-type="Suporte (Support)"
+   data-role="Aliado"
+   data-faction="Errantes &amp; Ruas da Cidade"
+   data-search="Baba A Velha dos Pombos e do Caldeirão Errantes &amp; Ruas da Cidade Aliado Suporte (Support) tier 2 Bruxa Urbana Suporte Controle Uma bruxa centenária de lenço vermelho que vive em um banco de madeira entalhado sob o grande carvalho da praça central. Os cidadãos a acham apenas uma idosa excêntrica que alimenta corvos e pombos gordos, mas ela lembra da fundação da cidade e guarda os velhos pactos das ruas.
+
+Seu banco caminha sobre raízes quando ninguém olha, seu bule ferve poções imprevisíveis e seu bando de aves serve como rede de espionagem gratuita para quem traz pão fresco e respeito. Fios Sugadores Pernocas da Vovó Bebidinha da Baba Alimentar os Pássaros">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/baba.png" alt="Retrato de Baba" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Baba</h2>
+      <p class="hero-card-title">A Velha dos Pombos e do Caldeirão</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Suporte (Support)</span>
+    <span>PV 6 • Dif 13</span>
+  </div>
+</a><a class="hero-card" href="personagens/bebop.html"
+   data-slug="bebop"
+   data-tier="2"
+   data-type="Brutamontes (Bruiser)"
+   data-role="Aliado"
+   data-faction="Sindicato da Sombra"
+   data-search="Bebop O Golem da Sucata Fiel Sindicato da Sombra Aliado Brutamontes (Bruiser) tier 2 Golem Arena Puxão Um autômato colossal feito de placas de caldeira, correntes de guindaste e um núcleo de brasa arcana, forjado por Mestra Shelly, uma velha ferreira viúva nos arredores da cidade. Sua voz sai por um fole metálico, mas seu coração é mais gentil que o de muitos paladinos.
+
+Para pagar os alquimistas que tratam a tosse incurável de sua criadora, Bebop luta nos fossos clandestinos de gladiadores sob as docas — lugar onde coleciona cicatrizes de aço e o ódio mortal de Lash. Garra Bomba Pegajosa Soco Explosivo Hiper-Raio">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/bebop.png" alt="Retrato de Bebop" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Bebop</h2>
+      <p class="hero-card-title">O Golem da Sucata Fiel</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Brutamontes (Bruiser)</span>
+    <span>PV 9 • Dif 14</span>
+  </div>
+</a><a class="hero-card" href="personagens/billy.html"
+   data-slug="billy"
+   data-tier="1"
+   data-type="Brutamontes (Bruiser)"
+   data-role="Inimigo"
+   data-faction="Errantes &amp; Ruas da Cidade"
+   data-search="Billy O Rebelde Cabeça-de-Bode Errantes &amp; Ruas da Cidade Inimigo Brutamontes (Bruiser) tier 1 Revoltado Corpo a Corpo Acorrentador Um agitador das guildas pobres que aceitou uma maldição de metamorfose em uma taverna pagã para ganhar chifres inquebráveis e voz de trovão. Hoje lidera motins contra coletores de impostos, milícias nobres e banqueiros.
+
+Armado com um porrete ferrado e correntes de prisão partidas, Billy nem sempre sabe distinguir um tirano de um aventureiro bem vestido — o que o coloca facilmente no caminho do grupo, seja como rival barulhento ou aliado de revolta. Tacada Chifrada Alterado Acorrentados">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/billy.png" alt="Retrato de Billy" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 1</span>
+      <span class="chip chip-role-inimigo">Inimigo</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Billy</h2>
+      <p class="hero-card-title">O Rebelde Cabeça-de-Bode</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Brutamontes (Bruiser)</span>
+    <span>PV 7 • Dif 11</span>
+  </div>
+</a><a class="hero-card" href="personagens/calico.html"
+   data-slug="calico"
+   data-tier="3"
+   data-type="Furtivo (Skulk)"
+   data-role="Inimigo"
+   data-faction="Sindicato da Sombra"
+   data-search="Calico A Lâmina da Gata Sombria Sindicato da Sombra Inimigo Furtivo (Skulk) tier 3 Assassina Furtividade Felina Ex-patrulheira de elite da Ordem do Selo de Cinza que rasgou o juramento ao perceber que os senhores feudais usavam caçadores como cães descartáveis. Hoje vende sua lâmina curva e seu familiar felino negro, Ava, no mercado de contratos.
+
+Rumores dizem que foi paga pelo Duque Fairfax para silenciar o herdeiro Arin, mas deixou a presa escapar viva — um erro ou uma jogada calculada que mantém toda a guilda de olhos nela. Bombas Apáticas Salto Cortante Ava Retornar às Sombras">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/calico.png" alt="Retrato de Calico" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 3</span>
+      <span class="chip chip-role-inimigo">Inimigo</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Calico</h2>
+      <p class="hero-card-title">A Lâmina da Gata Sombria</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Furtivo (Skulk)</span>
+    <span>PV 7 • Dif 17</span>
+  </div>
+</a><a class="hero-card" href="personagens/celeste.html"
+   data-slug="celeste"
+   data-tier="2"
+   data-type="Suporte (Support)"
+   data-role="Aliado"
+   data-faction="Círculo Arcano &amp; Feérico"
+   data-search="Celeste A Filha da Luz Oculta Círculo Arcano &amp; Feérico Aliado Suporte (Support) tier 2 Feérica Luz Truqueira Uma criatura feérica luminosa — último vestígio dos antigos unicórnios — que assumiu forma humana e trabalha como ilusionista em uma trupe itinerante de saltimbancos. Sob a maquiagem teatral, protege os párias da companhia.
+
+Quando o atirador de facas da trupe perdeu metade de sua alma em um pacto de taverna, Celeste decidiu usar seu brilho arcano para enfrentar senhores do crime e quebrar contratos infernais. Fome de Luz Truque Deslumbrante Adagas Radiantes Maravilha Brilhante">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/celeste.png" alt="Retrato de Celeste" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Celeste</h2>
+      <p class="hero-card-title">A Filha da Luz Oculta</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Suporte (Support)</span>
+    <span>PV 6 • Dif 14</span>
+  </div>
+</a><a class="hero-card" href="personagens/deadman-danny.html"
+   data-slug="deadman-danny"
+   data-tier="2"
+   data-type="À Distância (Ranged)"
+   data-role="Inimigo"
+   data-faction="Guilda dos Artífices"
+   data-search="Deadman Danny O Arauto Alado da Casa Fairfax Guilda dos Artífices Inimigo À Distância (Ranged) tier 2 Aéreo Alquimista Exibido Um ex-acrobata esquelético mantido de pé por correias alquímicas e um par de propulsores a óleo de fogo-grego forjados pela poderosa Casa Fairfax. Atua como bardo-mercenário e testador de engenhocas bélicas da família.
+
+Mais preocupado em fazer espetáculo diante de lordes e multidões do que com moralidade, sobrevoa campos de batalha espalhando óleo inflamável e gritando slogans patrocinados pelo Duque Fairfax. Rajada Agourenta Quimera V1 Alijar Combustível Fechar Negócio">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/deadman-danny.png" alt="Retrato de Deadman Danny" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-inimigo">Inimigo</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Deadman Danny</h2>
+      <p class="hero-card-title">O Arauto Alado da Casa Fairfax</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">À Distância (Ranged)</span>
+    <span>PV 6 • Dif 15</span>
+  </div>
+</a><a class="hero-card" href="personagens/drifter.html"
+   data-slug="drifter"
+   data-tier="3"
+   data-type="Solo"
+   data-role="Boss"
+   data-faction="Corte Carmesim"
+   data-search="Drifter O Errante da Noite Eterna Corte Carmesim Boss Solo tier 3 Vampiro Caçador Terror Um nosferatu ancestral de sobretudo sujo de barro e garras negras que assombra estradas ermas e tavernas de fronteira há mais de trezentos anos. Os senhores vampiros da Corte Carmesim o declararam proscrito porque ele caça quem bem entende.
+
+Para Drifter, guerras entre reinos são apenas banquetes ambulantes. O cheiro de sangue fresco o guia por léguas na escuridão. Implacável (2) Lacerar Marca do Perseguidor Cheiro de Sangue Noite Eterna">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/drifter.png" alt="Retrato de Drifter" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 3</span>
+      <span class="chip chip-role-boss">Boss</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Drifter</h2>
+      <p class="hero-card-title">O Errante da Noite Eterna</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Solo</span>
+    <span>PV 10 • Dif 18</span>
+  </div>
+</a><a class="hero-card" href="personagens/dynamo.html"
+   data-slug="dynamo"
+   data-tier="2"
+   data-type="Suporte (Support)"
+   data-role="Aliado"
+   data-faction="Guilda dos Artífices"
+   data-search="Dynamo O Erudito do Vazio Estelar Guilda dos Artífices Aliado Suporte (Support) tier 2 Erudito Gravitacional Protetor Antes um respeitado astrônomo e mestre da Real Academia, o Doutor acabou sugado por um astrolábio amaldiçoado que rompeu o véu entre as estrelas. Seu corpo agora é pura nebulosa contida dentro de uma armadura de bronze com visor de vidro.
+
+Apesar da aparência assustadora de golens estelares, Dynamo continua sendo um tutor paciente que corrige pergaminhos, ensina jovens aprendizes e sonha apenas em sentir o toque da mão de sua esposa sem queimá-la com magia pura. Pulso Cinético Emaranhamento Quântico Aurora Revigorante Singularidade">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/dynamo.png" alt="Retrato de Dynamo" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Dynamo</h2>
+      <p class="hero-card-title">O Erudito do Vazio Estelar</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Suporte (Support)</span>
+    <span>PV 7 • Dif 14</span>
+  </div>
+</a><a class="hero-card" href="personagens/graves.html"
+   data-slug="graves"
+   data-tier="2"
+   data-type="Líder (Leader)"
+   data-role="Inimigo"
+   data-faction="Corte Carmesim"
+   data-search="Graves A Aprendiz do Lich Corte Carmesim Inimigo Líder (Leader) tier 2 Necromante Invocadora Erudita Herdeira de uma linhagem de magistrados e conselheiros da Coroa que sempre a sufocaram com expectativas políticas. Nos porões proibidos da Real Academia, Darcy encontrou a mão mumificada de um antigo Arquilich — e em vez de entregá-la ao clero, tornou-se sua discípula devota.
+
+Pálida, cínica e brilhante, anda com um frasco de cinzas funerárias pendurado ao cinto e um bando de carniçais enterrados sob cada rua onde passa. Frasco dos Mortos Mãos Pegajosas Roubo de Essência Decreto Emprestado">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/graves.png" alt="Retrato de Graves" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-inimigo">Inimigo</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Graves</h2>
+      <p class="hero-card-title">A Aprendiz do Lich</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Líder (Leader)</span>
+    <span>PV 6 • Dif 14</span>
+  </div>
+</a><a class="hero-card" href="personagens/grey-talon.html"
+   data-slug="grey-talon"
+   data-tier="3"
+   data-type="À Distância (Ranged)"
+   data-role="Aliado"
+   data-faction="Ordem do Selo de Cinza"
+   data-search="Grey Talon O Velho Falcão da Vingança Ordem do Selo de Cinza Aliado À Distância (Ranged) tier 3 Arqueiro Vingança Armadilheiro Um patrulheiro veterano de cabelos prateados que ajudou a fundar a Ordem do Selo de Cinza décadas atrás. Depois que uma seita fanática incendiou sua fazenda na fronteira e massacrou toda sua família, abandonou a paz da velhice.
+
+Empunhando um arco longo talhado em osso de grifo e guiado por uma coruja espiritual verde-esmeralda, caça cultistas e monstros com frieza cirúrgica. Flecha Carregada Chuva de Flechas Armadilha Espiritual Coruja Guiada">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/grey-talon.png" alt="Retrato de Grey Talon" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 3</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Grey Talon</h2>
+      <p class="hero-card-title">O Velho Falcão da Vingança</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">À Distância (Ranged)</span>
+    <span>PV 6 • Dif 17</span>
+  </div>
+</a><a class="hero-card" href="personagens/haze.html"
+   data-slug="haze"
+   data-tier="3"
+   data-type="Furtivo (Skulk)"
+   data-role="Inimigo"
+   data-faction="Sindicato da Sombra"
+   data-search="Haze A Sombra da Câmara dos Sussurros Sindicato da Sombra Inimigo Furtivo (Skulk) tier 3 Espiã Sono Assassina Uma operativa sem rosto cuja silhueta feita de fumaça dourada e areia negra se dissolve ao luar. Serve à Câmara dos Sussurros — o serviço secreto oculto da Coroa — eliminando hereges, fugitivos planares e assassinos rebeldes.
+
+Suas adagas carregam pó de sonho que derruba sentinelas sem um gemido, mas sua promessa gentil ao pequeno Rem revela que ainda resta humanidade sob o véu de fumaça. Adaga Tranquilizante Bomba de Fumaça Obsessão Dança das Balas">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/haze.png" alt="Retrato de Haze" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 3</span>
+      <span class="chip chip-role-inimigo">Inimigo</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Haze</h2>
+      <p class="hero-card-title">A Sombra da Câmara dos Sussurros</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Furtivo (Skulk)</span>
+    <span>PV 6 • Dif 18</span>
+  </div>
+</a><a class="hero-card" href="personagens/holliday.html"
+   data-slug="holliday"
+   data-tier="2"
+   data-type="À Distância (Ranged)"
+   data-role="Aliado"
+   data-faction="Errantes &amp; Ruas da Cidade"
+   data-search="Holliday A Xerife da Fronteira Maldita Errantes &amp; Ruas da Cidade Aliado À Distância (Ranged) tier 2 Xerife Atiradora Perseguidor Xerife de uma província mineradora de fronteira cujo povoado inteiro foi exterminado em uma noite sangrenta por um bardo assassino conhecido apenas como O Trovador. Deixou sua estrela de cobre na capa empoeirada e cavalgou até a capital.
+
+Empunha uma carabina arcana de cano curto, barris de pólvora al química e um laço espiritual abençoado — mistura de justiça fronteiriça com teimosia inquebrável. Barril de Pólvora Saltador Tirando o Chapéu Laço Espiritual">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/holliday.png" alt="Retrato de Holliday" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Holliday</h2>
+      <p class="hero-card-title">A Xerife da Fronteira Maldita</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">À Distância (Ranged)</span>
+    <span>PV 6 • Dif 14</span>
+  </div>
+</a><a class="hero-card" href="personagens/infernus.html"
+   data-slug="infernus"
+   data-tier="2"
+   data-type="Padrão (Standard)"
+   data-role="NPC Social"
+   data-faction="Errantes &amp; Ruas da Cidade"
+   data-search="Infernus O Alquimista da Brasa Viva Errantes &amp; Ruas da Cidade NPC Social Padrão (Standard) tier 2 Taberneiro Fogo Veloz Um genasi/efreeti de pele cinzenta e cabeça sempre envolta em chamas douradas sob um chapéu de feltro ignífugo. Abandonou os assaltos de rua na juventude e hoje cuida do balcão da Taverna Brasa Viva — o ponto neutro mais seguro da Cidade Baixa.
+
+Serve hidromel apimentado a inquisidores, vampiras e gárgulas sem deixar o salão virar carnificina. Mas quando os cobradores ameaçam tomar o prédio de seu velho patrão Hank, o fogo volta a correr nas veias. Napalm Avanço Flamejante Incendiar Combustão Contusiva">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/infernus.png" alt="Retrato de Infernus" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-social">NPC Social</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Infernus</h2>
+      <p class="hero-card-title">O Alquimista da Brasa Viva</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Padrão (Standard)</span>
+    <span>PV 7 • Dif 14</span>
+  </div>
+</a><a class="hero-card" href="personagens/ivy.html"
+   data-slug="ivy"
+   data-tier="1"
+   data-type="Suporte (Support)"
+   data-role="Aliado"
+   data-faction="Errantes &amp; Ruas da Cidade"
+   data-search="Ivy A Gárgula Guardiã do Bairro Errantes &amp; Ruas da Cidade Aliado Suporte (Support) tier 1 Gárgula Voo Protetora Esculpida há séculos para vigiar o campanário de uma capela humilde, Ivy despertou durante uma tempestade arcana e desceu do telhado — apenas para ser acolhida com comida quente e um chapéu tricotado pela família de artesãos Arroyo.
+
+Apesar das asas de pedra e garras afiadas, tem coração entusiasta de irmã mais nova, protege o bairro pobre contra bandidos e transporta aliados pelos ares quando o perigo aperta. Espinhos Enredantes Conexão Puerária Forma de Pedra Entrega Aérea">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/ivy.png" alt="Retrato de Ivy" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 1</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Ivy</h2>
+      <p class="hero-card-title">A Gárgula Guardiã do Bairro</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Suporte (Support)</span>
+    <span>PV 6 • Dif 12</span>
+  </div>
+</a><a class="hero-card" href="personagens/kelvin.html"
+   data-slug="kelvin"
+   data-tier="3"
+   data-type="Suporte (Support)"
+   data-role="Aliado"
+   data-faction="Guilda dos Artífices"
+   data-search="Kelvin O Explorador da Cúpula Glacial Guilda dos Artífices Aliado Suporte (Support) tier 3 Gelo Explorador Cura O mais célebre cartógrafo e navegador polar do reino, desaparecido há sete anos após liderar uma expedição às Geleiras do Fim do Mundo para mapear um portal antigo financiado pela Casa Geist. Regressou sozinho, envolto em neve eterna e com o peito pulsando geada azul.
+
+Cavalheiro generoso que cura feridos com névoa congelante e desliza sobre pontes de gelo no ar — mas às vezes fala em vozes antigas que fazem bruxas como Baba estreitarem os olhos. Granada Congelante Caminho de Gelo Feixe Ártico Abrigo Gélido">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/kelvin.png" alt="Retrato de Kelvin" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 3</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Kelvin</h2>
+      <p class="hero-card-title">O Explorador da Cúpula Glacial</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Suporte (Support)</span>
+    <span>PV 8 • Dif 16</span>
+  </div>
+</a><a class="hero-card" href="personagens/lady-geist.html"
+   data-slug="lady-geist"
+   data-tier="4"
+   data-type="Solo"
+   data-role="Boss"
+   data-faction="Corte Carmesim"
+   data-search="Lady Geist A Condessa do Pacto Escarlate Corte Carmesim Boss Solo tier 4 Aristocrata Pacto Roubo de Vida Uma condessa imponente de vestido verde-esmeralda, leque de marfim e uma luva prateada presa por runas de selamento sobre o braço esquerdo monstruoso. Há meio século, para salvar sua casa nobre da ruína, aprisionou o arquidemônio Juramentado na própria carne.
+
+Na corte, financia expedições, bailes e guildas. Nos salões secretos, drena a vida de tolos e traidores quando a fome do braço ameaça devorar sua alma. Implacável (3) Bomba de Essência Drenagem de Vida Malícia Permuta Anímica">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/lady-geist.png" alt="Retrato de Lady Geist" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 4</span>
+      <span class="chip chip-role-boss">Boss</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Lady Geist</h2>
+      <p class="hero-card-title">A Condessa do Pacto Escarlate</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Solo</span>
+    <span>PV 11 • Dif 20</span>
+  </div>
+</a><a class="hero-card" href="personagens/lash.html"
+   data-slug="lash"
+   data-tier="2"
+   data-type="Brutamontes (Bruiser)"
+   data-role="Inimigo"
+   data-faction="Sindicato da Sombra"
+   data-search="Lash O Campeão Arrogante da Arena Sindicato da Sombra Inimigo Brutamontes (Bruiser) tier 2 Arrogante Aéreo Gladiador Um gladiador bigodudo de ombros largos, luvas de ferro e chicotes rúnicos que venceu cem lutas no Fosso do Urso sem nunca recusar aplausos ou provocar a plateia. Recusou-se a perder um combate comprado por chefes do crime puramente por orgulho.
+
+Usa ganchos no teto para voar acima dos oponentes e esmagá-los no chão como troféus. Ataque Terrestre Arpéu Açoite Pancada Mortal">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/lash.png" alt="Retrato de Lash" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-inimigo">Inimigo</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Lash</h2>
+      <p class="hero-card-title">O Campeão Arrogante da Arena</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Brutamontes (Bruiser)</span>
+    <span>PV 8 • Dif 15</span>
+  </div>
+</a><a class="hero-card" href="personagens/mcginnis.html"
+   data-slug="mcginnis"
+   data-tier="3"
+   data-type="Líder (Leader)"
+   data-role="NPC Social"
+   data-faction="Guilda dos Artífices"
+   data-search="McGinnis A Engenheira das Sentinelas Guilda dos Artífices NPC Social Líder (Leader) tier 3 Engenheira Torres Estrategista Mestra-artífice chefe da Casa Fairfax, famosa por transformar éter bruto em torres de balistas autônomas, muros de força rúnica e foguetes de cerco. Usa avental de couro chamuscado e um martelo de calibragem que dobra como arma.
+
+Não tem paciência para intrigas de nobres nem para o choro de Pocket: se o duque paga pelo aço e pelas gemas, ela constrói as máquinas que ganham guerras. Minitorreta Espectro Curandeiro Parede Espectral Bombardeio Intenso">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/mcginnis.png" alt="Retrato de McGinnis" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 3</span>
+      <span class="chip chip-role-social">NPC Social</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">McGinnis</h2>
+      <p class="hero-card-title">A Engenheira das Sentinelas</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Líder (Leader)</span>
+    <span>PV 8 • Dif 16</span>
+  </div>
+</a><a class="hero-card" href="personagens/mina.html"
+   data-slug="mina"
+   data-tier="1"
+   data-type="Furtivo (Skulk)"
+   data-role="Inimigo"
+   data-faction="Corte Carmesim"
+   data-search="Mina A Condessinha de Sangue Novo Corte Carmesim Inimigo Furtivo (Skulk) tier 1 Vampira Nobre Morcegos Filha mimada de barões banqueiros que forçaram sua transformação em vampira depois de um noivado político ruinoso. Veste vestidos góticos impecáveis, carrega um guarda-chuva laminado contra o sol e comanda enxames de morcegos.
+
+Ambiciona usurpar um assento de Viscondessa na Corte Carmesim e provar que não é apenas uma garota fútil — mesmo que seus acessos de fúria aristocrática digam o contrário. Sombrinha Debandada Sanguínea Beijo da Vampira Nox Nostra">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/mina.png" alt="Retrato de Mina" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 1</span>
+      <span class="chip chip-role-inimigo">Inimigo</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Mina</h2>
+      <p class="hero-card-title">A Condessinha de Sangue Novo</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Furtivo (Skulk)</span>
+    <span>PV 5 • Dif 13</span>
+  </div>
+</a><a class="hero-card" href="personagens/mirage.html"
+   data-slug="mirage"
+   data-tier="2"
+   data-type="Furtivo (Skulk)"
+   data-role="NPC Social"
+   data-faction="Círculo Arcano &amp; Feérico"
+   data-search="Mirage O Emissário dos Gênios do Deserto Círculo Arcano &amp; Feérico NPC Social Furtivo (Skulk) tier 2 Emissário Tempestade Teleporte Um diplomata-guardião das dunas orientais que veste mantos bordados a ouro e carrega o selo de Nashala Dion, regente dos Gênios exilados. Viajou por mares e desertos para negociar junto ao rei terras protegidas onde seu povo possa erguer uma cidade livre sem escravidão mágica.
+
+Educado, implacável e disciplinado, combate ladrões de relíquias com tornados de areia e escaravelhos ígneos. Escaravelhos de Fogo Diabo de Poeira Marca do Djinn Viajante">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/mirage.png" alt="Retrato de Mirage" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-social">NPC Social</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Mirage</h2>
+      <p class="hero-card-title">O Emissário dos Gênios do Deserto</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Furtivo (Skulk)</span>
+    <span>PV 7 • Dif 15</span>
+  </div>
+</a><a class="hero-card" href="personagens/mo-krill.html"
+   data-slug="mo-krill"
+   data-tier="2"
+   data-type="Brutamontes (Bruiser)"
+   data-role="Aliado"
+   data-faction="Sindicato da Sombra"
+   data-search="Mo &amp; Krill Os Senhores dos Túneis Subterrâneos Sindicato da Sombra Aliado Brutamontes (Bruiser) tier 2 Dupla Subterrâneo Imobilizador Uma parceria lendária dos esgotos e minas sob a cidade: Mo, uma fera-toupeira imensa de temperamento calmo, e Krill, um astuto contrabandista de boina armada sentado sobre suas costas. Controlam as rotas secretas sob as muralhas.
+
+Quando o jovem herdeiro Pocket fugiu ensanguentado de assassinos nobres, a dupla o escondeu nos túneis e o adotou. São informantes generosos — desde que você não chame Mo de rato. Desprezo Entocar Punhado de Areia Sequência">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/mo-krill.png" alt="Retrato de Mo &amp; Krill" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Mo &amp; Krill</h2>
+      <p class="hero-card-title">Os Senhores dos Túneis Subterrâneos</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Brutamontes (Bruiser)</span>
+    <span>PV 9 • Dif 14</span>
+  </div>
+</a><a class="hero-card" href="personagens/nurse-harrow.html"
+   data-slug="nurse-harrow"
+   data-tier="1"
+   data-type="Suporte (Support)"
+   data-role="NPC Social"
+   data-faction="Guilda dos Artífices"
+   data-search="Nurse Harrow A Enfermeira da Ala das Possessões Guilda dos Artífices NPC Social Suporte (Support) tier 1 Curandeira Sombria Boticária Uma boticária austera de óculos redondos e avental manchado de ervas escuras que dirige a Enfermaria das Possessões, o único hospício do reino preparado para tratar vítimas de maldições, pragas arcanas e sussurros demoníacos.
+
+Sua maleta médica guarda vidros com sanguessugas encantadas, vapores estimulantes e agulhas de prata — tanto para salvar inocentes quanto para arrancar o terror da mente de invasores. Hirudoterapia Vapores Malditos Agulhas Curativas Terrores à Espreita">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/nurse-harrow.png" alt="Retrato de Nurse Harrow" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 1</span>
+      <span class="chip chip-role-social">NPC Social</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Nurse Harrow</h2>
+      <p class="hero-card-title">A Enfermeira da Ala das Possessões</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Suporte (Support)</span>
+    <span>PV 5 • Dif 12</span>
+  </div>
+</a><a class="hero-card" href="personagens/paige.html"
+   data-slug="paige"
+   data-tier="1"
+   data-type="Suporte (Support)"
+   data-role="Aliado"
+   data-faction="Círculo Arcano &amp; Feérico"
+   data-search="Paige A Bibliomante das Crônicas Vivas Círculo Arcano &amp; Feérico Aliado Suporte (Support) tier 1 Bibliomante Escudos Contadora de Histórias Uma jovem escriba ruiva de óculos redondos, filha de livreiros respeitados da capital, capaz de invocar dragões de pergaminho, armaduras literárias e cavaleiros espectrais diretamente dos volumes que carrega na bolsa.
+
+Viaja pelas bibliotecas de feudos contando fábulas para crianças, enquanto investiga escondida qualquer rumor de um jovem necromante chamado Bryce — o irmão que ela nunca desistiu de trazer para casa. Leitura Voraz Proteção Narrativa Leitura Cativante Marcha dos Cavaleiros">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/paige.png" alt="Retrato de Paige" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 1</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Paige</h2>
+      <p class="hero-card-title">A Bibliomante das Crônicas Vivas</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Suporte (Support)</span>
+    <span>PV 5 • Dif 11</span>
+  </div>
+</a><a class="hero-card" href="personagens/paradox.html"
+   data-slug="paradox"
+   data-tier="3"
+   data-type="Solo"
+   data-role="Boss"
+   data-faction="Sindicato da Sombra"
+   data-search="Paradox A Ladra das Ampulhetas Quebradas Sindicato da Sombra Boss Solo tier 3 Temporal Assaltante Manipulação Uma figura mascarada por um elmo sem rosto com uma fenda em forma de fechadura brilhante e um manto pontilhado de engrenagens cronomânticas. Pertence à misteriosa Fraternidade do Paradoxo — ladrões que furtam coroas, pinturas e relíquias antes mesmo de serem trancadas no cofre.
+
+Para Paradox, roubar não é questão de ouro: é arte pura. Trocar de lugar no espaço com um cavaleiro para vê-lo cair na própria armadilha é seu passatempo favorito. Implacável (2) Granada Pulsante Parede Temporal Carabina Cinética Troca Paradoxal">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/paradox.png" alt="Retrato de Paradox" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 3</span>
+      <span class="chip chip-role-boss">Boss</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Paradox</h2>
+      <p class="hero-card-title">A Ladra das Ampulhetas Quebradas</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Solo</span>
+    <span>PV 9 • Dif 18</span>
+  </div>
+</a><a class="hero-card" href="personagens/pocket.html"
+   data-slug="pocket"
+   data-tier="2"
+   data-type="Furtivo (Skulk)"
+   data-role="Aliado"
+   data-faction="Guilda dos Artífices"
+   data-search="Pocket O Herdeiro da Maleta Oculta Guilda dos Artífices Aliado Furtivo (Skulk) tier 2 Fugitivo Manto Vivo Burst Lorde Arin Fairfax, filho renegado do homem mais rico do reino, forjou a própria morte após ser emboscado por assassinos dentro do castelo da família. Hoje vaga encapuzado usando o nome &#x27;Pocket&#x27; e carregando um manto voador senciente e uma maleta encantada capaz de engolir seu corpo inteiro.
+
+Sob aparência frágil e olhar cansado, esconde o sapo místico que guarda parte de sua magia e planeja desmascarar as armas proibidas de seu pai. Bombardeio Capa Voadora Maleta Encantada Aflição">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/pocket.png" alt="Retrato de Pocket" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Pocket</h2>
+      <p class="hero-card-title">O Herdeiro da Maleta Oculta</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Furtivo (Skulk)</span>
+    <span>PV 5 • Dif 15</span>
+  </div>
+</a><a class="hero-card" href="personagens/rat-king.html"
+   data-slug="rat-king"
+   data-tier="2"
+   data-type="Líder (Leader)"
+   data-role="Boss"
+   data-faction="Errantes &amp; Ruas da Cidade"
+   data-search="Rat King O Rei dos Três Milhões de Ratos Errantes &amp; Ruas da Cidade Boss Líder (Leader) tier 2 Críptido Enxame Submundo Uma criatura colossal com manto de retalhos reais, coroa de latão amassado e barba de bigodes longos que governa um império oculto de milhões de ratos sob as pedras da capital. Fala com pompa régia e desconfiança de qualquer bípede.
+
+Controla o acesso aos aquedutos, esgotos e cofres subterrâneos da cidade. Quem desrespeita suas fronteiras é devorado vivo por marés de dentes cinzentos. Granada de Sucata Rataria Pestimentas Reais Por Ratânia!">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/rat-king.png" alt="Retrato de Rat King" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-boss">Boss</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Rat King</h2>
+      <p class="hero-card-title">O Rei dos Três Milhões de Ratos</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Líder (Leader)</span>
+    <span>PV 8 • Dif 14</span>
+  </div>
+</a><a class="hero-card" href="personagens/rem.html"
+   data-slug="rem"
+   data-tier="1"
+   data-type="Suporte (Support)"
+   data-role="Aliado"
+   data-faction="Círculo Arcano &amp; Feérico"
+   data-search="Rem O Pequeno Viajante dos Sonhos Círculo Arcano &amp; Feérico Aliado Suporte (Support) tier 1 Onírico Mascote Sono Um ser pequenino e fofinho nascido no Plano dos Sonhos que caiu através de uma fenda de neblina durante uma noite de lua cheia. Anda de pijama e gorro carregando um travesseiro mágico cheio de penas estelares.
+
+Embora pareça inofensivo e sonolento, um único olhar dele faz cavaleiros inteiros bocejarem e largarem espadas, enquanto pequenos ajudantes fantasmagóricos carregam suas bagagens. Guerra de Travesseiro Ombro Amigo Ajudantezinhos Hora da Soneca">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/rem.png" alt="Retrato de Rem" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 1</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Rem</h2>
+      <p class="hero-card-title">O Pequeno Viajante dos Sonhos</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Suporte (Support)</span>
+    <span>PV 4 • Dif 11</span>
+  </div>
+</a><a class="hero-card" href="personagens/seven.html"
+   data-slug="seven"
+   data-tier="4"
+   data-type="Solo"
+   data-role="Boss"
+   data-faction="Círculo Arcano &amp; Feérico"
+   data-search="Seven O Herege da Tempestade Eterna Círculo Arcano &amp; Feérico Boss Solo tier 4 Apoteose Relâmpago Vilão Maior Condenado à morte pela Inquisição por blasfêmia arcana, Seven foi amarrado a um obelisco de cobre no alto de uma torre durante a pior tempestade do século — mas em vez de morrer, absorveu o relâmpago celestial e transformou sua cabeça em uma gaiola de fogo branco e trovão.
+
+Agora caminha envolto em manto esfarrapado e correntes partidas, reunindo energia mágica e acordos sombrios para derrubar os próprios deuses do panteão. Implacável (3) Raio Globular Carga Elétrica Surto de Energia Nuvem Tempestuosa">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/seven.png" alt="Retrato de Seven" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 4</span>
+      <span class="chip chip-role-boss">Boss</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Seven</h2>
+      <p class="hero-card-title">O Herege da Tempestade Eterna</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Solo</span>
+    <span>PV 12 • Dif 21</span>
+  </div>
+</a><a class="hero-card" href="personagens/shiv.html"
+   data-slug="shiv"
+   data-tier="2"
+   data-type="Brutamontes (Bruiser)"
+   data-role="Aliado"
+   data-faction="Ordem do Selo de Cinza"
+   data-search="Shiv O Redimido da Lâmina Serrilhada Ordem do Selo de Cinza Aliado Brutamontes (Bruiser) tier 2 Duelista Sangramento Fúria Um espadachim de topete impecável, casaco aberto e adagas serrilhadas que passou a juventude cometendo crimes sangrentos até ser encurralado — e poupado — pelo velho Grey Talon. Recebeu o selo da Ordem em regime de liberdade vigiada.
+
+Ignora a dor através de pura teimosia, deixa inimigos sangrando devagar e entra em frenesi implacável para finalizar presas feridas antes que fujam. Facas Serradas Fatiar e Picar Sangria Golpe Letal">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/shiv.png" alt="Retrato de Shiv" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Shiv</h2>
+      <p class="hero-card-title">O Redimido da Lâmina Serrilhada</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Brutamontes (Bruiser)</span>
+    <span>PV 8 • Dif 14</span>
+  </div>
+</a><a class="hero-card" href="personagens/silver.html"
+   data-slug="silver"
+   data-tier="2"
+   data-type="Brutamontes (Bruiser)"
+   data-role="Aliado"
+   data-faction="Ordem do Selo de Cinza"
+   data-search="Silver A Caçadora da Lua de Prata Ordem do Selo de Cinza Aliado Brutamontes (Bruiser) tier 2 Lobisomem Caçadora Boleadeira Uma mercenária calejada de casaco gasto e cicatrizes antigas que carrega a maldição da lua cheia nas veias — mas domina a fera com disciplina férrea e ervas amargas. Vive de contratos de captura na Taverna Brasa Viva.
+
+Usa uma besta pesada carregada às pressas, chutes brutais, boleadeiras de prata e, quando a paciência ou o sangue acabam, rasga a armadura para assumir a forma lupina. Tiro Rápido Sola da Bota Boleadeira Maldição Lupina">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/silver.png" alt="Retrato de Silver" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Silver</h2>
+      <p class="hero-card-title">A Caçadora da Lua de Prata</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Brutamontes (Bruiser)</span>
+    <span>PV 8 • Dif 14</span>
+  </div>
+</a><a class="hero-card" href="personagens/sinclair.html"
+   data-slug="sinclair"
+   data-tier="2"
+   data-type="Suporte (Support)"
+   data-role="NPC Social"
+   data-faction="Corte Carmesim"
+   data-search="Sinclair O Casal no Manequim Amaldiçoado Corte Carmesim NPC Social Suporte (Support) tier 2 Ilusionista Duas Almas Maldição Dois ilusionistas de teatro real cuja ambição acabou em tragédia: um pacto rompido fundiu as almas de Henrique e Savana dentro de um manequim articulado de madeira laqueada vestido com cartola e fraque.
+
+Vivem discutindo em voz alta enquanto fazem truques impressionantes, transformando guardas em coelhos e invocando um assistente espectral para atacar pelo flanco — desesperados por um exorcista ou ritual que devolva um corpo a cada um. Raio Atormentador Assistente Espectral Feitiço Lagomórfico Participação do Público">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/sinclair.png" alt="Retrato de Sinclair" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-social">NPC Social</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Sinclair</h2>
+      <p class="hero-card-title">O Casal no Manequim Amaldiçoado</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Suporte (Support)</span>
+    <span>PV 6 • Dif 14</span>
+  </div>
+</a><a class="hero-card" href="personagens/solomon.html"
+   data-slug="solomon"
+   data-tier="3"
+   data-type="Líder (Leader)"
+   data-role="NPC Social"
+   data-faction="Errantes &amp; Ruas da Cidade"
+   data-search="Solomon O Mestre do Tabuleiro da Praça Errantes &amp; Ruas da Cidade NPC Social Líder (Leader) tier 3 Estrategista Xadrez Mentor Um senhor sereno de manto simples que passa as tardes diante de um tabuleiro de pedra na praça central. Reis, ladrões, artífices e bruxas sentam diante dele em busca de perspectiva antes de tomar decisões que mudam o reino.
+
+Quando forçado a defender os inocentes da praça, as peças entalhadas de seu tabuleiro crescem em mármore vivo — bispos, cavalos, torres e uma rainha implacável que executa tiranos. Preparar Bispo Cavalo do Rei Torres Dobradas Desenvolver Rainha">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/solomon.png" alt="Retrato de Solomon" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 3</span>
+      <span class="chip chip-role-social">NPC Social</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Solomon</h2>
+      <p class="hero-card-title">O Mestre do Tabuleiro da Praça</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Líder (Leader)</span>
+    <span>PV 7 • Dif 17</span>
+  </div>
+</a><a class="hero-card" href="personagens/the-doorman.html"
+   data-slug="the-doorman"
+   data-tier="4"
+   data-type="Social"
+   data-role="NPC Social"
+   data-faction="Círculo Arcano &amp; Feérico"
+   data-search="The Doorman O Porteiro da Estalagem Baronesa Círculo Arcano &amp; Feérico NPC Social Social tier 4 Entidade Portais Anfitrião Aparenta ser um jovem mordomo ruivo de uniforme impecável e sorriso tranquilo parado diante da Estalagem da Baronesa, um prédio impossível cujas portas dão para cidades distantes e quartos sem janelas.
+
+Ninguém sabe há quantos séculos ele recebe viajantes. Ele jamais recusa hospedagem a quem paga com educação e respeito, mas hóspedes arrogantes descobrem que a suíte reservada pode ser um labirinto infinito fora do tempo. Sineta Portal Carrinho de Bagagem Hóspede do Hotel">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/the-doorman.png" alt="Retrato de The Doorman" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 4</span>
+      <span class="chip chip-role-social">NPC Social</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">The Doorman</h2>
+      <p class="hero-card-title">O Porteiro da Estalagem Baronesa</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Social</span>
+    <span>PV 8 • Dif 19</span>
+  </div>
+</a><a class="hero-card" href="personagens/venator.html"
+   data-slug="venator"
+   data-tier="3"
+   data-type="Solo"
+   data-role="Boss"
+   data-faction="Ordem do Selo de Cinza"
+   data-search="Venator O Inquisidor de São Bento Ordem do Selo de Cinza Boss Solo tier 3 Inquisidor Caçador Fogo Sagrado Um clérigo guerreiro de batina blindada, rosário de prata e besta pesada carregada com estacas consagradas pela Catedral Suprema. Onde outros padres apenas rezam contra trevas, Venator entra nas criptas com fogo sagrado e aço.
+
+Seu zelo absoluto faz dele um aliado implacável contra demônios e vampiros — mas se algum personagem do grupo carregar sangue amaldiçoado ou pacto sombrio, o inquisidor vira o antagonista mais temido do reino. Implacável (2) Granada da Consagração Tiro de Escopeta Armadilha Santa Ira Domini">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/venator.png" alt="Retrato de Venator" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 3</span>
+      <span class="chip chip-role-boss">Boss</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Venator</h2>
+      <p class="hero-card-title">O Inquisidor de São Bento</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Solo</span>
+    <span>PV 10 • Dif 18</span>
+  </div>
+</a><a class="hero-card" href="personagens/victor.html"
+   data-slug="victor"
+   data-tier="3"
+   data-type="Brutamontes (Bruiser)"
+   data-role="Inimigo"
+   data-faction="Corte Carmesim"
+   data-search="Victor O Cadáver Remendado Corte Carmesim Inimigo Brutamontes (Bruiser) tier 3 Morto-Vivo Raio Imortal Um gigante melancólico feito de membros costurados com fio de cobre e despertado por relâmpagos alquímicos em uma torre abandonada. Veste um casaco rasgado para esconder as cicatrizes e vaga por cemitérios e tavernas sombrias.
+
+Embora gentil quando não provocado, sua dor acumulada explode em descargas elétricas e uma aura de sofrimento tão intensa que até a própria morte se recusa a mantê-lo caído. Pilhado Energizar Aura do Sofrimento Reanimação Chocante">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/victor.png" alt="Retrato de Victor" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 3</span>
+      <span class="chip chip-role-inimigo">Inimigo</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Victor</h2>
+      <p class="hero-card-title">O Cadáver Remendado</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Brutamontes (Bruiser)</span>
+    <span>PV 10 • Dif 16</span>
+  </div>
+</a><a class="hero-card" href="personagens/vindicta.html"
+   data-slug="vindicta"
+   data-tier="2"
+   data-type="À Distância (Ranged)"
+   data-role="Inimigo"
+   data-faction="Ordem do Selo de Cinza"
+   data-search="Vindicta O Espírito da Forca de Salem Ordem do Selo de Cinza Inimigo À Distância (Ranged) tier 2 Atiradora Voo Fantasma O fantasma vingativo de uma jovem camponesa injustamente queimada e enforcada durante antigas caças às bruxas. Retornou descalça, pálida e flutuante, com olhos que brilham em azul espectral e um mosquete longo gravado com nomes de juízes corruptos.
+
+Voa silenciosamente acima dos telhados acompanhada de um corvo mensageiro, cravando estacas no chão para prender perseguidores e executando qualquer alvo ferido à distância. Estaca Voo Familiar Corvino Assassinar">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/vindicta.png" alt="Retrato de Vindicta" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-inimigo">Inimigo</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Vindicta</h2>
+      <p class="hero-card-title">O Espírito da Forca de Salem</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">À Distância (Ranged)</span>
+    <span>PV 5 • Dif 15</span>
+  </div>
+</a><a class="hero-card" href="personagens/violet.html"
+   data-slug="violet"
+   data-tier="1"
+   data-type="À Distância (Ranged)"
+   data-role="Aliado"
+   data-faction="Errantes &amp; Ruas da Cidade"
+   data-search="Violet A Pintora da Tinta Viva Errantes &amp; Ruas da Cidade Aliado À Distância (Ranged) tier 1 Artista Tinta Viva Controle Filha de mercadores rigorosos vindos do Oriente que rompeu com a família ao descobrir o segredo da caligrafia arcana — a arte de pintar com tinta misturada a pó de alma. Armada com um pincel gigante e frascos de nanquim vivo.
+
+Traça muros de tinta no ar que bloqueiam flechas, desliza sobre rastros coloridos ao lado dos rebeldes e aprisiona tiranos dentro de paisagens pintadas. Tinta Viva Estado de Fluxo Natureza Morta Paisagem Abstrata">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/violet.png" alt="Retrato de Violet" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 1</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Violet</h2>
+      <p class="hero-card-title">A Pintora da Tinta Viva</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">À Distância (Ranged)</span>
+    <span>PV 5 • Dif 12</span>
+  </div>
+</a><a class="hero-card" href="personagens/viscous.html"
+   data-slug="viscous"
+   data-tier="2"
+   data-type="Suporte (Support)"
+   data-role="Aliado"
+   data-faction="Círculo Arcano &amp; Feérico"
+   data-search="Viscous O Emissário das Profundezas Círculo Arcano &amp; Feérico Aliado Suporte (Support) tier 2 Gosma Psíquico Protetor Uma criatura abissal simpática e translúcida — na verdade uma anêmona telepática flutuando dentro de uma armadura gelatinosa de limo alquímico verde-esmeralda. Subiu dos fossos do oceano após sua cidade submarina ser atacada por um horror antigo.
+
+Apesar da voz borbulhante e da alegria infantil diante de coisas terrestres como pão e espadas, possui poderes psíquicos que erguem cubos curativos impenetráveis para salvar amigos. Poça Grudenta O Cubo Soco Pegajoso Bola de Gosma">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/viscous.png" alt="Retrato de Viscous" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-aliado">Aliado</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Viscous</h2>
+      <p class="hero-card-title">O Emissário das Profundezas</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Suporte (Support)</span>
+    <span>PV 7 • Dif 13</span>
+  </div>
+</a><a class="hero-card" href="personagens/vyper.html"
+   data-slug="vyper"
+   data-tier="2"
+   data-type="Furtivo (Skulk)"
+   data-role="Inimigo"
+   data-faction="Sindicato da Sombra"
+   data-search="Vyper A Górgona Fora-da-Lei Sindicato da Sombra Inimigo Furtivo (Skulk) tier 2 Górgona Veneno Ladra Uma mulher-serpente de cauda ágil e língua afiada que desliza pelos ladrilhos molhados mais rápido do que cavalos em galope. Não rouba por necessidade nem por ideologia — rouba porque fechaduras a insultam e prisões são tédio.
+
+Carrega adagas envenenadas que doem ainda mais quando a vítima já está sangrando, além de uma boleadeira encantada capaz de petrificar guardas no meio da corrida. Adaga Serrada Veneno Letal Escorregadia Bola Petrificante">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/vyper.png" alt="Retrato de Vyper" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 2</span>
+      <span class="chip chip-role-inimigo">Inimigo</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Vyper</h2>
+      <p class="hero-card-title">A Górgona Fora-da-Lei</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Furtivo (Skulk)</span>
+    <span>PV 6 • Dif 15</span>
+  </div>
+</a><a class="hero-card" href="personagens/warden.html"
+   data-slug="warden"
+   data-tier="4"
+   data-type="Solo"
+   data-role="Boss"
+   data-faction="Ordem do Selo de Cinza"
+   data-search="Warden O Guardião do Juramento Quebrado Ordem do Selo de Cinza Boss Solo tier 4 Paladino Antimagia Alquimista Um capitão-paladino blindado de manto azul e capa pesada que carrega frascos alquímicos de enfraquecimento e correntes rúnicas de contenção. Treinado desde menino por uma linhagem de sentinelas para conter catástrofes arcanas.
+
+Enquanto outros heróis imploram favores aos Patronos ou deuses antigos, Warden marcha contra eles em silêncio — convencido de que qualquer entidade que exige sangue mortal precisa ser acorrentada. Implacável (3) Frasco Alquímico Força de Vontade Palavra Amarrada Agora ou Nunca">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/warden.png" alt="Retrato de Warden" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 4</span>
+      <span class="chip chip-role-boss">Boss</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Warden</h2>
+      <p class="hero-card-title">O Guardião do Juramento Quebrado</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Solo</span>
+    <span>PV 11 • Dif 19</span>
+  </div>
+</a><a class="hero-card" href="personagens/wraith.html"
+   data-slug="wraith"
+   data-tier="3"
+   data-type="Líder (Leader)"
+   data-role="Boss"
+   data-faction="Sindicato da Sombra"
+   data-search="Wraith A Dama do Baralho Marcado Sindicato da Sombra Boss Líder (Leader) tier 3 Máfia Telecinese Cartas Uma mulher elegante de luvas roxas, chapéu de aba inclinada e braços etéreos ocultos sob o manto que comanda todas as casas de apostas clandestinas e agiotagem da cidade. Jamais levanta a voz quando uma carta assinada com sangue resolve o problema.
+
+Em combate, arremessa cartas de baralho afiadas por telecinese, desaparece através de projeções mentais e ergue inimigos no ar para esmagá-los como peças num jogo viciado. Truque de Cartas Projeção Mental Disparos Frenéticos Telecinese">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/wraith.png" alt="Retrato de Wraith" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 3</span>
+      <span class="chip chip-role-boss">Boss</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Wraith</h2>
+      <p class="hero-card-title">A Dama do Baralho Marcado</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Líder (Leader)</span>
+    <span>PV 8 • Dif 17</span>
+  </div>
+</a><a class="hero-card" href="personagens/yamato.html"
+   data-slug="yamato"
+   data-tier="3"
+   data-type="Solo"
+   data-role="Boss"
+   data-faction="Sindicato da Sombra"
+   data-search="Yamato A Herdeira da Lua Sétima Sindicato da Sombra Boss Solo tier 3 Samurai Vingança Transformação Uma guerreira implacável vinda das ilhas do leste após um golpe traidor assassinar seu irmão e destruir seu clã. Usando a máscara, o nome de Yamato e uma espada longa de lâmina dupla, ergueu a facção Lua Sétima nos cais estrangeiros.
+
+Silenciosa e mortal, concentra golpes que rasgam aço e, quando cercada, invoca uma forma de sombra invulnerável onde seus ferimentos não importam até que todos os inimigos caiam. Implacável (2) Corte Poderoso Voo Cortante Corte Carmesim Transformação Sombria">
+  <div class="hero-card-media">
+    <img src="assets/images/heroes/yamato.png" alt="Retrato de Yamato" loading="lazy">
+    <div class="hero-card-vignette"></div>
+    <div class="hero-card-badges">
+      <span class="chip chip-tier">Tier 3</span>
+      <span class="chip chip-role-boss">Boss</span>
+    </div>
+    <div class="hero-card-caption">
+      <h2 class="hero-card-name">Yamato</h2>
+      <p class="hero-card-title">A Herdeira da Lua Sétima</p>
+    </div>
+  </div>
+  <div class="hero-card-footer">
+    <span class="hero-card-type">Solo</span>
+    <span>PV 9 • Dif 18</span>
+  </div>
+</a>
+      </section>
+
+      <div id="emptyState" class="empty-state">
+        Nenhum personagem corresponde aos filtros atuais. Tente limpar os filtros acima.
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>Códice da Maçã Maldita × Daggerheart — Protótipo local de campanha em Português (PT-BR).</span>
+        <span>Retratos e referência base: The Deadlock Wiki • Sistema: Daggerheart SRD.</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="assets/js/hero-data.js"></script>
+  <script src="assets/js/motion.js"></script>
+  <script src="assets/js/codex.js"></script>
+</body>
+</html>

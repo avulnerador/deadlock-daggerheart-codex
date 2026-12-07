@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/citadel_*.txt
+data/deadlock_*.json
+data/raw_heroes_extracted.json
